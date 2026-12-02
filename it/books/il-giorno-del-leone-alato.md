@@ -135,8 +135,8 @@ inquietanti ma liberi, forti, | riflesso procedeva a suo
 senza crucci, alla ricerca dei | piacimento per blocchi
 cieli spaziosi | separati
 
-**che con l’aumentare dei fasci luminosi **
-**ferivano, cristallini, i miei occhi, **
+**che con l’aumentare dei fasci luminosi** 
+**ferivano, cristallini, i miei occhi,** 
 **ormai troppo stanchi.**
 
 # Narrazioni
