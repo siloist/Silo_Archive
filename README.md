@@ -14,5 +14,37 @@ Read [http://en.wikipedia.org/wiki/Markdown](http://en.wikipedia.org/wiki/Markdo
 We are planning to convert ALL Silo's books into Markdown format.
 Using GitHub we can allow others to help and keep track of all changes.
 
+## Layout
+
+```
+llms.txt        index for LLMs (llmstxt.org): one line per work and language
+catalog.yaml    every work: id, type, year, original language, path of each translation
+it/ en/ es/ fr/ the texts, one directory per language (ISO 639-1)
+  books/ letters/ speeches/ lectures/ notes/    the same type names in every language
+sources/        the original .rtf, .doc, .epub and .pdf files each text was converted from
+scripts/        catalog.py builds catalog.yaml and llms.txt
+```
+
+Files are named `<year>-<slug>.md` (books: `<slug>.md`), in ASCII, without spaces.
+The `permalink` of each text is the address it has always had: renaming a file does not change it.
+
+Every text starts with the same front matter:
+
+```yaml
+title: Guided Experiences
+work: experiencias-guiadas     # same key in every translation of the work
+type: book                     # book | letter | speech | lecture | notes
+year: 1980                     # only where the source states it
+lang: en
+original_lang: es
+permalink: /en/books/guided-experiences/
+edit: true
+source: sources/en/Experiencias_en.rtf   # the original, when there is one
+```
+
+Texts taken from silo.net also keep its old `id`, `group`, `date` and `place`.
+
+`catalog.yaml` and `llms.txt` are generated: after changing the front matter of a text, run `python3 scripts/catalog.py`.
+
 ## Collaboration
 this project is maintained at [https://github.com/Siloist/Silo_Archive](https://github.com/siloist/Silo_Archive) by Stefano Cecere <https://github.com/stefanocecere/>
