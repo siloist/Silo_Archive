@@ -12,7 +12,7 @@ converted_by: markdownforge (textutil+pandoc)
 
 # Contributi al Pensiero
 
-**PREMESSA**
+## PREMESSA
 
 Sentendoci parlare di “spazio di rappresentazione”, qualcuno penserà che si tratti di una sorta di “contenitore” all’interno del quale si manifestano certi “contenuti” di coscienza. Se poi quel qualcuno riterrà che tali “contenuti” siano le immagini e che queste funzionino come delle semplici copie della percezione, dovremo superare svariate difficoltà prima di arrivare ad un qualche accordo. In effetti, chi pensa così si colloca nella prospettiva di una psicologia ingenua che paga un pesante tributo alle scienze naturali dato che parte, senza alcuna discussione, da una visione dei fenomeni psichici in termini di materialità.
 
@@ -22,11 +22,11 @@ In questo lavoro intenderemo l’immagine come un modo *attivo* di porsi nel mon
 
 Mendoza, novembre 1988
 
-Psicologia dell'immagine
+## Psicologia dell'immagine
 
-**I. IL PROBLEMA DELLO SPAZIO NELLO STUDIO DEI FENOMENI DI COSCIENZA**
+### I. IL PROBLEMA DELLO SPAZIO NELLO STUDIO DEI FENOMENI DI COSCIENZA
 
-**1. Precedenti**
+#### 1. Precedenti
 
 E’ molto curioso che numerosi psicologi, per i quali i fenomeni prodotti dalla sensazione risultavano collocati in uno spazio esterno, parlando delle rappresentazioni (che intendevano come copie di quanto percepito) non si siano affatto preoccupati di indicare “dove” queste ultime si dessero. Evidentemente debbono aver creduto che, per il fatto di descrivere le manifestazioni della coscienza associandole al trascorrere (senza spiegare però in cosa consistesse tale trascorrere) e di interpretare le fonti di tali manifestazioni (situate nello spazio esterno) come cause determinanti, avessero esaurito il tema delle domande e delle risposte essenziali per fondare la loro scienza. Debbono anche aver pensato che il tempo in cui accadono i fenomeni (tanto esterni quanto interni) fosse un tempo assoluto e che lo spazio avesse validità solo per la “realtà” esterna, e non per la coscienza, pur se questa di frequente deforma lo spazio nelle immagini, nei sogni e nelle allucinazioni.
 
@@ -44,7 +44,7 @@ Inoltre, la nostra preoccupazione non è rivolta al “problema dell’origine d
 
 Dobbiamo riconoscere, infine, sempre a proposito di precedenti, che per quanto riguarda la descrizione della spazialità dei fenomeni di rappresentazione, Binswanger<sup>3</sup> ha dato un contributo di un certo interesse, senza però essere approdato alla comprensione del significato profondo del “dove” si danno le rappresentazioni.
 
-**2. Differenze fra sensazione, percezione e immagine**
+#### 2. Differenze fra sensazione, percezione e immagine
 
 Definire la sensazione in termini di processi nervosi afferenti che iniziano in un recettore e si trasmettono al sistema nervoso centrale, o questioni simili, è proprio della fisiologia e non della psicologia. Un tale modo di procedere non è utile ai nostri scopi.
 
@@ -60,7 +60,7 @@ Riguardo all’immagine si è tentato questo tipo di caratterizzazione: “eleme
 
 Noi preferiamo intendere l’immagine come una rappresentazione strutturata e formalizzata delle sensazioni o percezioni che provengono, o sono pervenute, dall’ambiente esterno od interno. L’immagine, quindi, non è “copia”, ma sintesi, intenzione e, pertanto, non mera passività della coscienza.<sup>5</sup>
 
-**3. L’idea che “la coscienza è nel mondo” come precauzione descrittiva nei confronti delle interpretazioni della psicologia ingenua**
+#### 3. L’idea che “la coscienza è nel mondo” come precauzione descrittiva nei confronti delle interpretazioni della psicologia ingenua
 
 Dobbiamo recuperare l’idea che tutte le sensazioni, le percezioni e le immagini siano forme di coscienza; seguendo quest’idea sarebbe più corretto parlare di “coscienza della sensazione, coscienza della percezione e coscienza dell’immagine”. Ciò non significa collocarsi in posizione appercettiva (nella quale si ha coscienza di un fenomeno psichico). Qui si sta dicendo che è la coscienza stessa a modificare il proprio modo di essere o, meglio, che la coscienza non è altro se non un modo di essere, per esempio, essere “emozionata”, “in attesa” ecc.
 
@@ -88,9 +88,9 @@ Posso, inoltre, immaginare la tastiera collocata sulla finestra che è davanti a
 
 Ma scopro anche alcune cose impossibili. Non posso, per esempio, immaginare tali oggetti senza colore, anche se cerco di renderli “trasparenti”; e questo perché in tale “trasparenza” si evidenzieranno in ogni caso dei contorni o delle differenze, appunto, di colore, o forse dei “chiaroscuri”. Sto verificando che estensione e colore sono contenuti non indipendenti e che, quindi, non posso mai immaginare un colore senza estensione. E proprio questo mi fa riflettere sul fatto che *se non posso rappresentare il colore senza l’estensione, l’estensione della rappresentazione fa emergere la “spazialità” nella quale l’oggetto rappresentato si colloca*. Ed è questa spazialità che ci interessa.
 
-**II. COLLOCAZIONE DEL RAPPRESENTATO NELLA SPAZIALITA’ DEL RAPPRESENTARE**
+### II. COLLOCAZIONE DEL RAPPRESENTATO NELLA SPAZIALITA’ DEL RAPPRESENTARE
 
-**1. Differenti tipi di percezione e rappresentazione**
+#### 1. Differenti tipi di percezione e rappresentazione
 
 Gli psicologi di tutte le epoche hanno elaborato lunghe liste sulle sensazioni e sulle percezioni e, al giorno d’oggi, con la scoperta di nuovi recettori nervosi, si parla anche di termorecettori, barocettori, recettori interni di acidità e alcalinità, ecc.
 
@@ -102,7 +102,7 @@ Ci interessa, piuttosto, stabilire un parallelismo tra rappresentazioni e percez
 
 Sfortunatamente, la rappresentazione è stata molto spesso limitata alle sole immagini visive<sup>7</sup> e, allo stesso modo, la spazialità è stata riferita quasi sempre alla visione, quando invece anche le percezioni e le rappresentazioni uditive indicano la localizzazione - in qualche “luogo” - delle sorgenti dello stimolo, e lo stesso vale per quelle tattili, gustative, olfattive e, ovviamente, per quelle che si riferiscono alla posizione del corpo e ai fenomeni dell’intracorpo.<sup>8</sup>
 
-**2. Interazione tra immagini che si riferiscono a diverse sorgenti percettive**
+#### 2. Interazione tra immagini che si riferiscono a diverse sorgenti percettive
 
 Nell’automatismo che abbiamo descritto nell’esempio precedente, si è parlato di una connessione fra il discorrere in parole e il movimento delle dita che, battendo sui tasti, fanno apparire dei caratteri grafici sul monitor. Da questo esempio risulta chiaro che si sono potute associare precise posizioni spaziali a vissuti cinestetici, e che, se non fosse esistita spazialità in questi ultimi, tale associazione sarebbe stata impossibile. Ma l’esempio ci permette anche di verificare come il pensiero espresso in parole possa tradursi nel movimento delle dita associato a delle posizioni dei tasti. Il fenomeno della “traduzione”, che qui si evidenzia, è però assai frequente e si dà con rappresentazioni che corrispondono a percezioni di diversi sensi. Facciamo un esempio. Chiudiamo gli occhi e mettiamoci in ascolto di differenti sorgenti sonore: ben presto ci renderemo conto del fatto che i globi oculari tendono a spostarsi nella direzione della percezione acustica. Oppure immaginiamo un’aria musicale: al farlo, ci accorgeremo che i meccanismi di fonazione tendono ad adeguarsi ad essa (soprattutto negli acuti e nei gravi). Questo fenomeno di “verbigerazione” è indipendente dal fatto che l’aria musicale sia stata immaginata come cantata o anche solo come “canticchiata” dal soggetto, oppure che la rappresentazione sia stata effettuata sulla base di un’orchestra sinfonica. E già il parlare dei suoni acuti come “alti” e di quelli gravi come “bassi”, rivela una spazialità nell’apparato di fonazione e una sua capacità di “posizionamento” in rapporto ai suoni.
 
@@ -110,7 +110,7 @@ Ma esistono interazioni anche fra immagini corrispondenti ad altri sensi e, su q
 
 Non risulta dunque strano che numerose allegorizzazioni che appaiono nei sogni, nel folklore, nei miti, nei testi religiosi e anche nel fantasticare quotidiano, abbiano come base tali traduzioni da un senso all’altro e, di conseguenza, da un sistema di immagini ad un altro. Se le cose stanno così, quando un soggetto a cui, per esempio, è apparso in sogno un grande fuoco, si desta con una forte acidità di stomaco, oppure quando un aggrovigliarsi delle lenzuola intorno alle gambe fa sorgere immagini di affondamento nelle sabbie mobili, la cosa più adeguata da fare sembra essere una ricerca esaustiva sui fenomeni di cui ci stiamo occupando qui; al contrario, sommare degli altri miti a drammatizzazioni di questo tipo, che sono qualcosa di immediato, non favorisce affatto il lavoro di interpretazione.
 
-**3. La tendenza a trasformarsi propria della rappresentazione**
+#### 3. La tendenza a trasformarsi propria della rappresentazione
 
 Nell’esempio usato in precedenza, abbiamo visto come fosse possibile alterare il colore, la forma, le dimensioni, la posizione, la prospettiva, ecc., della tastiera. E’ chiaro che possiamo anche “ricreare” completamente un oggetto fino a renderlo irriconoscibile da ciò che era all’origine. Ma anche se la nostra tastiera risultasse alla fine trasformata in una pietra (come il principe in rospo), e anche se tutte le caratteristiche della nostra nuova immagine fossero quelle di una pietra, per noi quella pietra sarebbe la tastiera trasformata. Tale riconoscimento risulta possibile grazie al ricordo, alla storia che manteniamo viva nella nostra rappresentazione. Da questo deriva che la nuova immagine visiva deve essere una strutturazione non più visiva ma di altro tipo. E’ appunto la strutturazione in cui l’immagine si dà che ci permette di riconoscere l’oggetto in questione e di evidenziare dei climi e dei toni affettivi che ad esso si riferiscono anche quando tale oggetto sia scomparso o risulti notevolmente modificato.
 
@@ -120,7 +120,7 @@ Ci troviamo in un mondo sulle cui variazioni la percezione sembra tenerci contin
 
 In altri termini: *la struttura percezione-immagine è un comportamento della coscienza nel mondo, il cui senso è la trasformazione del mondo stesso* <sup>10</sup>.
 
-**4. Riconoscimento e non riconoscimento di ciò che è percepito**
+#### 4. Riconoscimento e non riconoscimento di ciò che è percepito
 
 Posso riconoscere la tastiera che vedo davanti a me grazie alle rappresentazioni che ne accompagnano le percezioni. Se, per qualche circostanza ignota, la tastiera avesse subito qualche importante modifica, nel vederla di nuovo sperimenterei una non-corrispondenza con le rappresentazioni che ho di essa. Questo fatto potrebbe innescare una vasta gamma di fenomeni psichici, che vanno dalla sorpresa sgradevole fino al non riconoscimento dell’oggetto che mi si presenterebbe come “altro”, come qualcosa di diverso da quello che pensavo di trovare. In quest’ultimo caso, l’“altro” che non “corrisponde”, rivelerebbe la non concordanza tra le nuove percezioni e le vecchie immagini. Nel momento in questione starei effettuando un confronto, starei analizzando le differenze tra la tastiera che ricordo e l’attuale.
 
@@ -128,7 +128,7 @@ Il non riconoscimento di un nuovo oggetto che mi si presenta è, in realtà, un 
 
 Abbiamo visto come l’immagine sia in grado di rendere l’oggetto indipendente dal contesto nel quale era stato percepito. Essa è dotata di sufficiente plasticità per modificarsi e svincolarsi dai propri riferimenti. Questo è tanto vero che il riaccomodamento dell’immagine alla nuova percezione non presenta difficoltà - difficoltà che invece si manifestano chiaramente nei fatti connessi con l’immagine in sé, come avviene per i fenomeni emotivi e per i toni corporei che accompagnano la rappresentazione. Di conseguenza, *l’immagine può “transitare” (trasformandosi), per diversi tempi e spazi di coscienza*. Stando così le cose, nel momento attuale di coscienza posso ritenere in memoria l’immagine passata di questo oggetto, che è ormai diverso da come era allora, e posso anche protenderla, spingendola a trasformarsi in ciò che, secondo me, l’oggetto in questione “arriverebbe ad essere” oppure facendole assumere tutti i possibili modi di essere dell’oggetto stesso.
 
-**5. Immagine della percezione e percezione dell’immagine**
+#### 5. Immagine della percezione e percezione dell’immagine
 
 A ogni percezione corrisponde un’immagine, per cui i due termini conformano sempre una struttura. Ma possiamo verificare come anche l’affettività e il tono corporeo non possano risultare estranei a quel carattere di globalità che è proprio della coscienza.
 
@@ -146,9 +146,9 @@ Le immagini, che corrispondono al riconoscimento di “ciò che è pericoloso”
 
 Detto in altro modo: il pericolo esalta la percezione e le immagini dell’intracorpo ad essa corrispondenti; ma proprio perché tale struttura si riferisce direttamente alla percezione-immagine di ciò che è pericoloso (esterno al corpo), la contaminazione, l’“invasione” del corpo da parte di ciò che è pericoloso risulta ineludibile. Tutta la mia coscienza, in questo caso, è coscienza-in-pericolo dominata da ciò che è pericoloso: senza frontiera, senza distanza, senza “spazio” esterno, in quanto sento il pericolo in me, per-me (dentro di me), all’“interno” dello spazio di rappresentazione, “dentro”, rispetto al vissuto cenestesico-tattile della testa e della pelle. E la mia risposta più immediata, più “naturale” è fuggire il pericolo, fuggire da me stesso in pericolo (attivando immagini traccianti che, dal mio spazio di rappresentazione, vanno in direzione opposta a ciò che è pericoloso e “fuori” del mio corpo). Se, in questa situazione, per un processo di riflessione su di me, decidessi di continuare ad affrontare ciò che è pericoloso, dovrei farlo “lottando contro me stesso”, rifiutando ciò che è pericoloso dentro di me, ponendo, per mezzo di una nuova prospettiva, una distanza mentale tra la risposta compulsiva della fuga ed il pericolo. Dovrei insomma modificare la profondità di collocazione delle immagini nello spazio di rappresentazione e, pertanto, la percezione che ho di esse.
 
-**III. CONFIGURAZIONE DELLO SPAZIO DI RAPPRESENTAZIONE**
+### III. CONFIGURAZIONE DELLO SPAZIO DI RAPPRESENTAZIONE
 
-**1. Modificazioni dello spazio di rappresentazione al variare del livello di coscienza**
+#### 1. Modificazioni dello spazio di rappresentazione al variare del livello di coscienza
 
 Abitualmente si conviene che durante il sonno la coscienza abbandoni gli interessi quotidiani, trascurando gli stimoli dei sensi esterni, ai quali risponde solo eccezionalmente, e cioè quando gli impulsi superano una determinata soglia oppure si avvicinano ad un “punto di allerta”.
 
@@ -164,7 +164,7 @@ Così collocate, le immagini “tracciano” delle attività in direzione dell�
 
 Ma esiste, per lo meno, un altro caso in cui la mia collocazione nella scena onirica si dà in modo diverso. E’ quello in cui mi vedo “dal di fuori”, cioè vedo la scena, nella quale sono inserito e nella quale agisco, da un punto di osservazione “esterno” alla scena stessa. Questo caso somiglia a quello in cui, in veglia, mi vedo “dal di fuori” (come quando rappresento, teatralizzo o fingo un determinato atteggiamento). La differenza tra i due casi sta nel fatto che in veglia posso appercepire me stesso (regolo, controllo, modifico il mio agire), mentre nel sogno, in cui la capacità autocritica è diminuita, “credo” che la scena si svolga proprio nel modo in cui mi si presenta. Pertanto, la direzione della sequenza del sogno sembra sfuggire al mio controllo.
 
-**2. Modificazioni dello spazio di rappresentazione negli stati alterati di coscienza**
+#### 2. Modificazioni dello spazio di rappresentazione negli stati alterati di coscienza
 
 Nell’affrontare i fenomeni che caratterizzano gli stati alterati di coscienza, lasceremo da parte le distinzioni che classicamente si stabiliscono tra l’illusione e l’allucinazione; utilizzeremo invece come riferimento alcune immagini che, per le loro caratteristiche, si è portati a confondere con percezioni del mondo esterno. Certo, uno “stato alterato” non è solo questo, ma è questo l’aspetto che qui ci interessa.
 
@@ -184,13 +184,13 @@ Ma il punto importante, per noi, sta nella conformazione di tali immagini e nell
 
 A questo punto possiamo stabilire alcuni punti fermi: un ripiegamento della rappresentazione motoria su di sé, ossia una collocazione dell’immagine più “dentro” di quanto necessario per poter funzionare da “tracciante” impedisce di agire nel mondo esterno (come nell’esempio della tastiera collocata “dentro” la testa invece che “di fronte agli occhi”);<sup>17</sup> nel caso di “anestesie”, la perdita della sensazione di “limite” tra lo spazio interno e quello esterno impedisce la corretta collocazione dell’immagine, la quale produce effetti allucinatori allorché in certe occasioni “si esteriorizza”; nel dormiveglia (“sogno da svegli” e sonno paradossale) le immagini, “interiorizzandosi”, agiscono sull’intracorpo; anche nella situazione di “coscienza emozionata” numerose immagini tendono a dirigersi verso l’intracorpo ed ad agire su di esso.
 
-**3. La natura dello spazio di rappresentazione**.
+#### 3. La natura dello spazio di rappresentazione.
 
 Non abbiamo parlato di uno spazio di rappresentazione in sé né di un quasi-spazio mentale. Abbiamo detto che la rappresentazione in quanto tale non può rendersi indipendente dalla spazialità; ma con questo non abbiamo affermato che la rappresentazione occupi uno spazio. E’ la forma della rappresentazione spaziale ciò che prendiamo in considerazione. Stando così le cose, se parliamo di “spazio di rappresentazione” senza riferirci ad una rappresentazione specifica, è perché stiamo considerando l’insieme delle percezioni e immagini (non visive) che danno l’esperienza vissuta ed il tono corporeo e di coscienza nel quale mi riconosco come “io”, nel quale mi riconosco come un “continuo”, nonostante il fluire e il cambiamento che vado sperimentando. Quindi, lo “spazio di rappresentazione” è tale non perché sia un contenitore vuoto che debba essere riempito da fenomeni di coscienza, ma perché la sua natura è rappresentazione per cui, quando sorgono determinate immagini, la coscienza non può fare altro che presentarle sotto la forma dell’estensione. In modo analogo, avremmo potuto insistere sull’aspetto *materiale* della cosa rappresentata, riferendoci alla sostanzialità, senza per questo parlare dell’immagine nel senso in cui si esprimono la fisica o la chimica. Ci saremmo riferiti, in quel caso, ai dati *iletici*, ai dati materiali che non sono la materialità stessa. E, ovviamente, a nessuno verrebbe in mente che la coscienza abbia un colore o che sia un contenitore colorato per il fatto che le rappresentazioni visive si presentano colorate.
 
 Ma nonostante tutto, sussiste una difficoltà. Quando diciamo che lo spazio di rappresentazione ha diversi livelli e profondità, è perché stiamo parlando di uno spazio volumetrico, tridimensionale, oppure perché la struttura percettivo-rappresentativa della mia cenestesi mi si presenta volumetricamente? E’ vera, senza alcun dubbio, la seconda alternativa; ed è per questo che le rappresentazioni possono apparire in alto o in basso, a sinistra o a destra e avanti o indietro, e che anche lo “sguardo” si colloca, rispetto all’immagine, in una prospettiva determinata.
 
-**4. Compresenza, orizzonte e paesaggio nel sistema di rappresentazione**
+#### 4. Compresenza, orizzonte e paesaggio nel sistema di rappresentazione
 
 Possiamo considerare lo spazio di rappresentazione come la “scena” nella quale si svolge la rappresentazione e dalla quale abbiamo escluso lo “sguardo”. Ed è chiaro che in una “scena” si sviluppa una struttura di immagini che deriva o è derivata da numerose fonti percettive e da percezioni di immagini precedenti.
 
@@ -208,7 +208,7 @@ Le distinzioni fin qui adottate fra spazio “interno” e spazio “esterno” 
 
 Se le immagini permettono di riconoscere e di agire, allora individui e popoli tenderanno a trasformare il mondo in modi diversi a seconda della struttura del loro paesaggio e delle loro necessità (o di ciò che considerino le loro necessità).
 
-**Note a Psicologia dell'immagine**
+### Note a Psicologia dell'immagine
 
 1 "Ciò che noi, in quanto fenomenologicamente ingenui, prendiamo per meri fatti: ossia, che 'a noi uomini' una cosa spaziale appare sempre in una certa 'orientazione', ad esempio orientata nel campo visivo verso l'alto o il basso, a sinistra o a destra, vicino o lontano; che possiamo vedere una cosa solo in una certa 'distanza', 'profondità'; che tutte le variabili profondità, in cui essa può essere veduta, si riferiscono ad un invisibile, ma a noi, come ideale punto limite, ben familiare centro di tutte le orientazioni, da noi 'localizzato' nella testa - tutte queste sedicenti fatticità, accidentalità della visione spaziale, che sono estranee al 'vero', 'oggettivo' spazio, si rivelano fino alla minima particolarità empirica come necessità essenziali. Si rivela pertanto che una cosa spaziale è visibile soltanto per mezzo di apparizioni non soltanto da noi uomini, ma anche da parte di Dio - quale rappresentante ideale della conoscenza assoluta -, nelle quali apparizioni è e deve esser data soltanto 'prospetticamente' variando in molteplici ma determinate guise e quindi in mutevoli 'orientazioni'.
 
@@ -260,11 +260,11 @@ Ci sembra che nei due casi citati sia la rappresentazione a giocare un ruolo sos
 
 17 Dopo un forte spavento, o dopo aver vissuto un profondo conflitto, il soggetto si rende conto che le membra non rispondono più alla sua volontà; una paralisi di questo tipo può durare per un breve periodo, ma può anche protrarsi nel tempo. Casi come l’improvviso ammutolire per uno shock emotivo appartengono alla stessa gamma di fenomeni.
 
-**Discussioni storiologiche**
+## Discussioni storiologiche
 
 .
 
-**PREMESSA**
+### PREMESSA
 
 Abbiamo fissato come obiettivo del nostro lavoro il chiarimento dei *requisiti preliminari necessari* per dare fondamento alla Storiologia. E’ chiaro che disporre di un *sapere cronologico* sugli avvenimenti storici non è ragione sufficiente per avanzare pretese di scientificità. Né basta, per questo, utilizzare nella ricerca le risorse oggi offerte dalle nuove tecniche. La Storiologia non diventerà una scienza per il solo fatto di desiderarlo, né per l’ingegnosità dei suoi contributi né per l’ampiezza delle informazioni raccolte; lo diventerà solo superando le difficoltà insite nelle domande che riguardano la giustificazione delle sue premesse iniziali. Questo scritto, poi, non si occupa neppure del modello ideale o desiderabile di costruzione storica, ma della possibilità stessa del costruire storico coerente.
 
@@ -280,9 +280,9 @@ Per concludere, precisiamo che useremo il termine “Storiologia” al posto di 
 
 Mendoza, agosto 1989
 
-**I. IL PASSATO VISTO DAL PRESENTE**
+### I. IL PASSATO VISTO DAL PRESENTE
 
-**1. La deformazione della storia mediata**
+#### 1. La deformazione della storia mediata
 
 E’ opportuno, in via preliminare, mettere in luce alcuni difetti relativi alla trattazione del fatto storico che non contribuiscono alla comprensione dei problemi fondamentali della Storiologia. Certo, in questo campo i difetti sono numerosi; il prenderne in considerazione alcuni contribuirà però a liberarci di un *modo* particolare di sviluppare i temi, che porta all’oscuramento concreto del fatto storico, non per l’assenza del dato ma per la particolare interferenza che il narratore esercita su di esso.
 
@@ -300,15 +300,15 @@ Dunque, le deformazioni storiche sono numerose. Ma fra tutte, quella sicuramente
 
 Abbiamo considerato quattro casi di un modo difettivo di trattare i fatti storici: li ricapitoliamo ora brevemente per non tornare più su di essi, e scartare così tutte le opere caratterizzate dalla loro particolare maniera di affrontare le tematiche storiche. Il primo caso è rappresentato dall’introduzione intenzionale, da parte dello storico, del momento in cui vive all’interno di un racconto, di un mito, di un testo religioso o letterario; la manipolazione delle fonti è un altro caso; un altro ancora è la semplificazione e la stereotipia; c’è, infine, la “censura” dovuta ad antepredicativi epocali. Ma è bene dire, a questo punto, che uno storico che rendesse esplicita o manifestasse apertamente l’ineluttabilità di tali errori, risulterebbe degno di essere preso in seria considerazione in quanto la sua verrebbe ad essere un’esposizione meditata, della quale si potrebbe seguire razionalmente lo sviluppo. Per nostra fortuna, casi del genere sono frequenti e ci permettono una discussione feconda.<sup>10</sup>
 
-**2. La deformazione della storia immediata**
+#### 2. La deformazione della storia immediata
 
 Qualsiasi autobiografia, qualsiasi racconto riguardante la propria vita (che all’autore appare come la cosa più indubitabile, immediata e conosciuta) presenta innegabili distorsioni e scostamenti rispetto ai fatti accaduti. Lasciamo da parte ogni traccia di possibile malafede, supponendo che il racconto in questione sia destinato solo alla persona che lo ha scritto e non alla pubblicazione. Si potrebbe trattare, ad esempio, di un “diario” personale. Ma ecco che nel rileggere tale diario, potremmo constatare che: 1. I “fatti” descritti quasi nello stesso momento in cui accadevano sono stati enfatizzati relativamente a certi nodi, significativi in quel momento, ma irrilevanti nel momento attuale (l’autore potrebbe ora pensare che avrebbe dovuto evidenziare altri aspetti e che, riscrivendo il “diario”, lo farebbe in modo diverso); 2. La descrizione ha il carattere di una ri-elaborazione di quanto accaduto nel senso che costituisce una strutturazione effettuata da una prospettiva temporale diversa da quella attuale; 3. I fatti sono stati giudicati utilizzando una scala di valori molto diversa da quella attuale; 4. Vari fenomeni psicologici - a volte compulsivi -, che hanno trovato nel racconto il pretesto per manifestarsi, hanno talmente condizionato la descrizione da far vergognare il lettore di oggi per l’autore di ieri (per il candore, o la perspicacia forzata, o le lodi sperticate, o la critica ingiustificata, ecc.). Non sarebbe difficile fare una quinta, sesta o settima considerazione sulle deformazioni del fatto storico personale. Ma se le cose stanno così, che accadrà al momento di descrivere fatti storici non vissuti da noi e già interpretati da altri? E’ chiaro che la riflessione storica viene portata avanti da colui che riflette secondo la prospettiva propria del suo momento storico, ed è da questa prospettiva che i fatti accaduti vengono osservati e quindi necessariamente modificati.
 
 Dalla linea di pensiero sviluppata fin qui sembra emergere un certo scetticismo riguardo alla possibilità stessa di una descrizione storica fedele. Ma l’interesse di questo scritto non è centrato su tale punto e questo proprio perché fin dall’inizio abbiamo ammesso che il compito dello storico sempre comporta una costruzione intellettuale. Ciò che ci spinge a porre le cose in questo modo è la necessità di mettere in chiaro che la temporalità e la prospettiva personale dello storico sono temi inevitabili di ogni considerazione storiologica. Ci chiediamo infatti: “In che modo si crea una distanza così grande tra il fatto e il racconto di esso?” “Come mai il racconto di uno stesso fatto cambia con il trascorrere del tempo?” “Che vuol dire che i fatti trascorrono al di fuori dalla coscienza?” “E che tipo di rapporto esiste tra la temporalità vissuta e quella del mondo sul quale esprimiamo delle opinioni e rispetto al quale sosteniamo dei punti di vista?” Queste sono alcune delle domande a cui bisogna rispondere se si vuole dare un fondamento reale a una Storiologia consacrata come scienza o - ancora prima di questo - ammettere la possibilità che essa esista come tale. Si potrà replicare che la Storiologia (o la Storiografia) già esiste di fatto. Senza dubbio è così; ma da come stanno le cose, essa sembra possedere le caratteristiche più di un sapere che di una *scienza*.
 
-**II. IL PASSATO VISTO SENZA IL FONDAMENTO TEMPORALE**
+### II. IL PASSATO VISTO SENZA IL FONDAMENTO TEMPORALE
 
-**1. Concezioni della storia**
+#### 1. Concezioni della storia
 
 Solo da pochi secoli si è cominciato a cercare una ragione o un sistema di leggi che spiegassero lo sviluppo dei fatti storici, sempre però senza dar conto della natura dei fatti stessi. Per gli autori che hanno seguito questo approccio, non si trattava semplicemente di raccontare degli avvenimenti, ma di stabilire un ritmo o una forma che a questi potessero essere applicati. Si è molto discusso anche sul soggetto storico, nel quale, una volta isolato, si è preteso di collocare il motore dei fatti. Di volta in volta il soggetto storico è stato identificato con l’essere umano, con la natura o con Dio; eppure, in nessuno di questi casi ci è mai stato spiegato che cosa sia il cambiamento od il movimento storico. La questione è stata di frequente elusa in questo modo: si è dato per scontato che il tempo, proprio come lo spazio, non potesse essere considerato in se stesso, ma solo in rapporto ad una certa sostanzialità, per cui si è andati direttamente a tale sostanzialità. Da questa maniera di procedere è risultato una specie di “rompicapo” infantile, in cui i pezzi che non si incastravano tra loro venivano forzati affinché lo facessero in ogni modo.
 
@@ -322,7 +322,7 @@ Non si è evidenziato a sufficienza il nesso che unisce Vico a Herder;<sup>16</s
 
 In Comte<sup>18</sup> la filosofia della storia acquista una dimensione sociale e spiega il fatto umano. La sua legge dei tre stadi (teologico, metafisico e positivo) ricorda ancora la concezione di Vico. Comte non si preoccupa molto di chiarire la natura di questi “stadi” ma, una volta stabiliti, essi gli sono di grande utilità per comprendere il cammino dell’Umanità e la sua direzione, cioè il senso della Storia: “On peut assurer aujourd’hui que la doctrine qui aura suffisamment expliqué l’ensemble du passé obtiendra inévitablement, par suite de cette seule épreuve, la présidence mentale de l’avenir”.<sup>19</sup> E’ chiaro che la Storia servirà come strumento d’azione entro lo schema del destino pratico della conoscenza, entro il “voir pour prévoir”.
 
-**2. La Storia come forma**
+#### 2. La Storia come forma
 
 Come in Comte, anche in Spengler<sup>20</sup> appare un interesse pratico non dissimulato per la previsione storica. E tale previsione gli sembra davvero possibile; ecco come si esprime: “In questo libro viene tentata per la prima volta una prognosi della storia. Ci si è proposti di predire il destino di una cultura e, propriamente, dell’unica che oggi stia realizzandosi sul nostro pianeta, la civiltà euro-occidentale e americana, nei suoi stadi futuri”.<sup>21</sup> Quanto all’interesse pratico, Spengler vorrebbe che le nuove generazioni si dedicassero ad attività come l’ingegneria, l’architettura, la medicina, abbandonando ogni forma di filosofia o di pensiero astratto, ormai entrati nella “tappa di declino”. Spengler mostra di avere anche altri interessi allorché indica un genere di politica (sia in senso stretto sia in senso lato) che deve corrispondere al momento preciso e immediatamente successivo alla cultura in cui si trova a scrivere.<sup>22</sup>
 
@@ -330,9 +330,9 @@ In Comte la Storia poteva ancora essere compresa su scala umana. La sua legge de
 
 La visione spengleriana della “civiltà” \[*Zivilisation*\] come momento ultimo di una cultura \[*Kultur*\] non ha impedito che Toynbee<sup>23</sup> assumesse la civiltà come unità di ricerca. In effetti, già nell’introduzione a *Uno studio sulla storia*, discutendo il problema dell’unità storica minima, Toynbee abbandona la “storia nazionale” che gli appare artificialmente isolata ed irreale in quanto dipendente da molteplici entità che abbracciano una regione più vasta di quella legata alla “nazione”. A Toynbee interessa soprattutto lo studio comparato delle civiltà. Il concetto di “società” è, però, da lui spesso utilizzato al posto di quello di “civiltà”. La cosa più interessante (ai nostri fini) sta nell’interpretazione che egli dà del processo storico. Il soggetto della Storia non è più un essere biologico segnato dal destino, ma un’identità guidata da spinte (o arresti) fra l’aperto ed il chiuso. Una sorta di meccanismo di sfida-risposta spiega il movimento sociale. Comunque, né l’impulso è considerato nell’opera di Toynbee in stretto senso bergsoniano né la concezione della sfida-risposta è una semplice trasposizione dell’idea di stimolo-risposta, di riflesso, al modo di Pavlov. Infine, secondo Toynbee, le grandi religioni trascendono la disintegrazione delle civiltà e ci permettono di intuire un “piano” e un “proposito” nella Storia. In ogni caso, il costante adeguarsi della sua trattazione ad una certa forma già data mantiene questo autore lontano dalla comprensione della temporalità.
 
-**III. STORIA E TEMPORALITA**’
+### III. STORIA E TEMPORALITA’
 
-**1. Temporalità e processo**
+#### 1. Temporalità e processo
 
 Già Hegel ci aveva insegnato a distinguere - nel terzo libro, seconda sezione della *Scienza della logica* - tra processi meccanici, chimici e vitali. Ecco il passo: “Il resultato del processo meccanico non è in pari tempo già dato, prima del processo stesso; la fine sua non è nel suo cominciamento, come avviene nello scopo. Il prodotto è una determinatezza nell’oggetto come posta estrinsecamente”. Il suo processo è, inoltre, esteriorità che non ne altera la ipseità e che non si esplica per mezzo di essa. Più oltre Hegel scrive: “Il chimismo stesso è la prima negazione dell’oggettività indifferente e dell’esteriorità della determinatezza; è dunque ancora affetto dall’immediato per sé stare dell’oggetto e dell’esteriorità. Non è quindi ancora per sé quella totalità del proprio determinarsi, che sorge da lui e nella quale esso anzi si toglie”. E’ nel processo vitale che appare la finalità nella misura in cui l’individuo vivente si pone in tensione rispetto alla sua presupposizione originaria e si colloca come soggetto in sé e per sé di fronte al supposto mondo oggettivo...
 
@@ -360,7 +360,7 @@ Dunque, solo partendo dalla temporalità dell’*esser-ci* si può comprendere c
 
 In conclusione siamo tornati a Husserl passando per Heidegger.<sup>28</sup> E lo abbiamo fatto non discutendo “se la filosofia debba o no essere scienza”, ma chiedendoci se l’analisi esistenziale basata sulla fenomenologia permetta di dare fondamento alla scienza storiologica. Ad ogni modo, appare chiaro come le accuse di solipsismo che sono state mosse alla fenomenologia risultino inconsistenti già dopo l’intervento di Heidegger; e così la strutturalità temporale dell’*esser-ci* conferma, da un’altra prospettiva, l’immenso valore della teoria di Husserl.
 
-**2. Orizzonte e paesaggio temporale**
+#### 2. Orizzonte e paesaggio temporale
 
 Non è necessario discutere qui sul fatto che una qualsiasi situazione viene configurata grazie alla rappresentazione di fatti accaduti e di fatti più o meno possibili nel futuro che, all’essere comparati con fenomeni attuali, permettono appunto di strutturare quella che si suole chiamare “situazione presente”. Questo *inevitabile* processo di rappresentazione nei confronti dei fatti fa sì che questi, in nessun caso, possano avere in sé la struttura che gli si attribuisce. Pertanto, quando parliamo di “paesaggio”, intendiamo riferirci a situazioni che implicano sempre fatti ponderati attraverso lo “sguardo” dell’osservatore.
 
@@ -380,7 +380,7 @@ D’altra parte dobbiamo riconoscere che, così come si può fare incursione, a 
 
 Anche se il tema delle generazioni è stato trattato da diversi autori (Dromel, Lorenz, Petersen, Wechssler, Prinder, Drerup, Mannheim ecc.), dobbiamo a Ortega l’avere individuato, nella sua teoria delle generazioni, il punto fermo a partire dal quale diventa possibile la comprensione del movimento intrinseco del processo storico.<sup>31</sup> Se si vuole dar ragione del divenire dei fatti, si deve fare uno sforzo simile a quello a suo tempo compiuto da Aristotele quando, grazie ai concetti di potenza e atto, cercò di spiegare il movimento. L’argomentazione basata sulla percezione sensoriale non era sufficiente a giustificare il movimento, così come oggi non risulta adeguato spiegare il divenire storico con l’azione di determinati fattori, in rapporto ai quali l’essere umano svolge la funzione di elemento passivo o, al massimo, quella di “cinghia di trasmissione”.
 
-**3. La storia umana**
+#### 3. La storia umana
 
 Abbiamo visto come la costituzione aperta dell’essere umano *si riferisca* al mondo in senso ontologico e non semplicemente ontico. Abbiamo inoltre osservato come in tale costituzione aperta primeggi il futuro come pro-getto e come finalità. Tale costituzione, progettata e aperta, struttura il momento in cui si trova in maniera tale che inevitabilmente lo “appaesaggia” come *situazione attuale* attraverso l’“incrocio” di ritenzioni e protensioni temporali, che si dispongono non come degli “ora” lineari, ma come *attualizzazioni* di tempi diversi.
 
@@ -402,7 +402,7 @@ Se, per astrazione, si “fermasse” l’incessante fluire, si potrebbe parlare
 
 Per mezzo del “reticolo” o “atomo” minimo costituito dal momento storico, è certamente possibile comprendere processi più vasti, “dinamiche” molecolari della vita storica, per così dire. Ma per far questo, è necessario, evidentemente, sviluppare una teoria completa della storia. Ma una tale impresa non rientra nei limiti di questo breve lavoro.
 
-**4. I pre-requisiti della Storiologia**
+#### 4. I pre-requisiti della Storiologia
 
 Non siamo noi a dover stabilire quali caratteristiche debba avere la Storiologia come scienza. Questo è un compito che spetta agli storiologi e agli epistemologi. Noi ci siamo preoccupati di far sorgere le domande necessarie alla comprensione fondamentale del fenomeno storico visto “dall’interno”, senza rispondere alle quali la Storiologia potrà diventare scienza della storia solo in senso formale, ma non scienza della temporalità umana in senso profondo.
 
