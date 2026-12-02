@@ -12,7 +12,7 @@ converted_by: markdownforge (textutil+pandoc)
 
 # Dizionario del Nuovo Umanesimo
 
-**A**
+## A
 
 **Adattamento** (der. di adattare, dal lat. tardo *adaptare*, comp. di *ad*- e *aptare*). Capacità degli esseri viventi che consente loro di sopravvivere quando mutano le condizioni ambientali. Accordo di una struttura con il suo ambiente. Senza entrare nel merito della discussione sul significato di ⎝struttura e di ⎝ambiente, e solo a titolo di citazione, diremo che: *1*. si chiama adattamento crescente lo sviluppo di una struttura che interagisce con il proprio ambiente; *2*. nell'adattamento stabile una struttura può rimanere più o meno invariata, ma tende a destrutturarsi a causa dei cambiamenti dell'ambiente; *3*. nell'adattamento decrescente, la struttura tende all'isolamento dall'ambiente e, di conseguenza, cresce la differenziazione tra i suoi fattori interni. *4*. Nel caso dell'inadattamento, si possono osservare due varianti: a) la situazione di adattamento decrescente per isolamento o per decomposizione dell'ambiente; b) la situazione di superamento di un ambiente che risulta insufficiente a intrattenere relazioni interattive. Ogni adattamento crescente conduce alla modificazione progressiva della struttura e del suo ambiente e, in questo senso, comporta il ⎝superamento del vecchio da parte del nuovo. Infine, in un sistema chiuso, si produce la disarticolazione di struttura e ambiente.
 
@@ -114,7 +114,7 @@ Il Nuovo Umanesimo afferma: *1*. il riconoscimento della libertà di azione all'
 
 Rispetto alle precedenti affermazioni, si suole parlare di coerenza o incoerenza nell'azione.
 
-**B**
+## B
 
 **Bene sociale** Benessere. Oggetto e misura del progresso della società. Si riferisce anche all'autorganizzazione, all'uguaglianza e alla prosperità dei cittadini, all'ampiezza dei loro diritti e delle loro libertà.
 
@@ -142,7 +142,7 @@ La burocrazia ha struttura gerarchica e, fatta eccezione per gli alti funzionari
 
 Il principale strumento di lotta contro la burocrazia è lo sviluppo della democrazia diretta, il controllo del popolo sul potere, la partecipazione dei cittadini a tutti i settori e a tutti i livelli di amministrazione e lo sviluppo della “glasnost” (trasparenza e comunicazione pubblica attraverso i mezzi di diffusione delle attività dei funzionari).
 
-**C**
+## C
 
 **Capitalismo** La sociologia dei secoli XIX e XX definisce così il regime economico-sociale la cui spinta propulsiva è costituita dall'accrescimento del capitale.
 
@@ -296,7 +296,7 @@ Il Nuovo Umanesimo apprezza profondamente la pratica della critica sia nella vit
 
 Nelle società differenziate, ogni ceto sociale possiede determinate particolarità di cultura politica, ma allo stesso tempo esistono norme e istituzioni comuni a tutti che garantiscono una relativa stabilità socio-politica e impediscono la dissoluzione sociale. La cultura politica dello Stato si concentra sulle norme e sulle istituzioni giuridiche riguardanti la sfera politica, comprese la costituzione, le leggi politiche e altri documenti. La cultura politica comprende anche tradizioni e abitudini che si trasmettono a livello di gruppo e perfino di famiglia.
 
-**D**
+## D
 
 **Darwinismo sociale** Scuola sociologica della fine del XIX secolo che ha esteso le idee del naturalista inglese Charles Darwin sull'evoluzione delle specie mediante la selezione naturale all'evoluzione sociale dell'umanità, confondendo biologia e sociologia. L'assolutizzazione della tesi relativa alla lotta per l'esistenza e la sua estensione alla vita sociale conduce alla negazione di un'altra tendenza dello sviluppo della natura: la solidarietà all'interno della specie e il reciproco aiuto. Il darwinismo sociale si ricollega alla scuola antropologica razziale, stimolando l'aggressività nel comportamento dell'essere umano e trasformandolo da fratello in nemico e rivale dei suoi stessi simili.
 
@@ -392,7 +392,7 @@ Il dogmatismo è stato, e continua a essere, un freno per il progresso spiritual
 
 L'umanesimo si è formato storicamente nella lotta implacabile contro il dogmatismo medievale, praticando e introducendo innovazioni culturali. Lo spirito universalista, aperto e creatore del Nuovo Umanesimo prosegue attualmente la lotta contro ogni dogmatismo che limiti artificialmente le capacità creative dell'essere umano.
 
-**E**
+## E
 
 **Ecologia** (composto con eco-, dal gr. *oîkos*, casa e -logo, dal gr. *lógos*, discorso) Dobbiamo a Lamarck e a Treviranus le basi e il nome della nuova scienza che cominciò a esser chiamata “biologia” a partire dal 1802. Inoltre, la vecchia storia naturale venne rimodellata da E. Haeckel nel 1869, e cominciò a far parte della biologia sotto la denominazione di “ecologia”. Questo ramo del sapere ha sempre mirato ad osservare il rapporto tra gli organismi e l'ambiente in cui essi vivono. Oggi l'ecologia studia l’adattamento delle diverse specie sulla base dei loro bisogni energetici, nutritivi e riproduttivi. A livello scolastico, si divide in ecologia vegetale, animale e umana. In termini generali, l'ecologia si interessa all'adattamento delle specie e ai fattori che intervengono su di esse (terreni, climi e altre specie).
 
@@ -494,7 +494,7 @@ L'evoluzione comprende una serie di cambiamenti destinati ad una complessificazi
 
 Nella scienza biologica, la dottrina evoluzionista pretende di spiegare i fenomeni naturali mediante trasformazioni successive di un’unica realtà primaria, materiale, sottoposta a movimento perpetuo, per virtù delle quali si passa dal semplice e omogeneo al composto ed eterogeneo. Questa teoria, tuttavia, presenta dei seri problemi, dal momento che alcune cosmologie (e le derivanti posizioni biologiche) tentano di dimostrare che da un punto originario tutto si vada trasformando fino a perdere energia e ordine. Ma negli ultimi anni e dopo lo studio delle strutture dissipative (dovuto soprattutto a Prigogine), il concetto di evoluzione è stato modificato radicalmente, modificando sia le vecchie concezioni sia quelle più recenti basate sul semplice principio entropico. Alla luce di questi cambiamenti concettuali, va rivista non soltanto l'idea di evoluzione, ma anche (per esempio, nel campo delle scienze sociali) quella di ⎝rivoluzione, che comporta rotture e discontinuità in un processo evolutivo.
 
-**F**
+## F
 
 **Famiglia** (dal lat. *familia*, der. di *famulus*, servitore. Stava a designare gli schiavi che erano sottoposti a un *dominus*, padrone; trasl. passa ad indicare tutti gli abitanti della casa, liberi e schiavi) Gruppo di individui che hanno in comune una condizione domestica o appartengono a uno stesso nucleo.
 
@@ -558,7 +558,7 @@ Questo termine con il tempo si è andato modificando verso l'uso più frequente 
 
 **Fronte d'azione** Organizzazione di lotta che riunisce membri di un settore sociale per la difesa dei loro interessi. Attualmente, le organizzazioni della base sociale possono svilupparsi grazie all'ampliamento di diversi fronti d'azione considerati come “diversità convergenti” dal punto di vista dell’obiettivo, ma atti a generare cambiamenti progressivi o a catena (⎝effetto dimostrazione) all’interno dello schema di potere vigente. In questo senso, l'organizzazione dei lavoratori non può essere mantenuta nei limiti proposti dal sindacalismo, con il suo allontanamento dalla base e la sua progressiva tendenza verticista. I raggruppamenti di base dei lavoratori, costituiti in fronti d'azione autonomi e con molti legami con altri fronti, costituiscono una nuova forma di organizzazione e di azione in sintonia con il processo di ⎝destrutturazione e di decentralizzazione che oggi si verifica in tutti i campi.
 
-**G**
+## G
 
 **Gandhismo** Dottrina e movimento sociale, il cui fondatore e leader fu il pensatore e politico indiano Mohandas Karamchand Gandhi, più noto come Mahatma Gandhi (1869-1948). Nel 1893 organizzò in Sud Africa una campagna degli indiani contro la legislazione discriminatoria mediante la resistenza passiva. Nel 1919 avviò in India, all'epoca colonia inglese, un movimento di massa contro il colonialismo mediante la non-cooperazione e il boicottaggio delle merci inglesi. Usò come strumenti politici il digiuno e la disobbedienza civile, respingendo per principio la violenza.
 
@@ -652,7 +652,7 @@ La guerra fredda, in sostanza, ha colpito l'economia dell'URSS e ha contribuito 
 
 A metà degli anni Novanta si osservano fenomeni di recrudescenza di alcuni aspetti politici e psicologici della guerra fredda nei conflitti regionali dei Balcani, in Estremo Oriente e in alcune zone della CSI. Tutto ciò richiede l'intensificazione del movimento contro la guerra. Gli umanisti condannano la mentalità della guerra fredda e i conflitti bellici mascherati da “conflitti locali”.
 
-**I**
+## I
 
 **Idealismo** Spesso ci si riferisce al platonismo e al neoplatonismo come a filosofie idealiste, ma poiché dal punto di vista della teoria degli universali questi filosofi sono considerati “realisti”, avendo affermato che le idee sono “reali”, il termine idealismo applicato a queste correnti dà luogo a equivoci. È preferibile, perciò, parlare dell'idealismo moderno in termini filosofici riferiti all'aspetto gnoseologico e metafisico. In generale, questi filosofi assumono come punto di partenza della loro riflessione non il mondo circostante (“esterno”) ma l'“io”, o la “coscienza” e appunto perché l'“io” è ideatore, è rappresentativo, il termine idealismo appare giustificato. Dal punto di vista gnoseologico, la domanda di base è “come si possono conoscere le cose?”, e dal punto di vista metafisico “essere” significa “essere dato nella coscienza”. L'idealismo risulta quindi un modo di intendere l'essere. Ciò non significa che l'idealismo pretende di ridurre l'essere o la realtà alla coscienza o al soggetto.
 
@@ -752,7 +752,7 @@ Il Nuovo Umanesimo è internazionalista, purché venga rispettata la diversità 
 
 L'internazionalismo è la posizione opposta al ⎝nazionalismo. Pone in evidenza una realtà determinante maggiore di quella dello Stato nazionale, realtà in cui le società finiscono per sperimentare e conoscere l'esistenza di un sistema mondiale oppressivo che deve essere modificato. Man mano che l'internazionalismo imperialista avanza e demolisce lo Stato nazionale crescono la disuguaglianza, la discriminazione e lo sfruttamento, ma anche nel concentramento del potere imperialista si verifica l'aumento di entropia che condurrà il futuro impero mondiale al caos generale. Gli internazionalisti, in questa emergenza, identificano i loro interessi con quelli di tutta l'umanità che subisce gli effetti di uno stesso sistema globalizzato.
 
-**L**
+## L
 
 **Leader** (der. di (to) lead, guidare) Dirigente, capo o guida di un partito politico, di un gruppo parlamentare, di un gruppo sociale o di una qualunque altra collettività; colui che è primo in una competizione sportiva. Il termine si è esteso alla sfera politica e alla sociologia partendo dall'area sportiva.
 
@@ -810,7 +810,7 @@ La libertà morale non è uguale all'amoralismo e al nichilismo, sebbene queste 
 
 Arbitrarietà non è sinonimo di libertà, ma alienazione in quanto questa si manifesta in modo antiumano nella coazione dell'intenzione degli altri. L'autentica libertà dell'essere umano non può essere limitata a lui stesso, ma presuppone, invariabilmente, la presenza della libertà negli altri.
 
-**M**
+## M
 
 **Machiavellismo** Dottrina politica dello scrittore italiano Niccolò Machiavelli (1469-1527), che consiglia l'uso della malafede quando risulti necessaria a sostenere la politica di uno Stato. È nota la sua affermazione secondo cui “il fine giustifica i mezzi”. Si considera inoltre machiavellismo il modo di procedere nella diplomazia con astuzia, doppiezza e perfidia. Il machiavellismo, nella misura in cui considera soltanto l'utilità dei risultati, è considerato una variante del pragmatismo.
 
@@ -890,7 +890,7 @@ Il movimento sorse come protesta contro la divisione del mondo in due blocchi po
 
 **Movimento umanista** L'insieme delle persone che condividono le proposte del ⎝Nuovo Umanesimo. Queste proposte, nel senso più ampio, si trovano espresse nel documento del movimento umanista (⎝umanista, documento). Il movimento umanista non è una istituzione sebbene dia luogo a numerosi raggruppamenti e organizzazioni. Il movimento umanista non si propone di egemonizzare le diverse correnti umaniste e umanitarie (⎝umanitarismo) ed esprime con chiarezza le differenze con tali correnti. Stabilisce comunque relazioni specifiche con tutti i gruppi progressisti in base a criteri di non-discriminazione, di reciprocità e di convergenza della diversità.
 
-**N**
+## N
 
 **Nazionalismo** Riguardante o relativo a una nazione. Dottrina o movimento che esaltano la personalità nazionale o ciò che reputano come tale i sostenitori di essa; dottrina delle rivendicazioni politiche, economiche e culturali delle nazionalità oppresse.
 
@@ -964,7 +964,7 @@ Il Nuovo Umanesimo tende alla modifica dello schema di potere con lo scopo di tr
 
 **Nuovo ordine** *1*. Espressione hitleriana che si riferiva a un'Europa centralizzata, sul piano economico e su quello politico, sotto il controllo della Germania. *2*. Espressione entrata in uso a partire dagli anni dalla presidenza di R. Reagan. Si riferisce all'organizzazione delle relazioni internazionali in base a un modello economico e a un tipo di egemonia militare detenuta dagli Stati Uniti. *3*. Nuovo ordine economico internazionale. Posizione difesa dai ⎝paesi in via di sviluppo. Alcune delle misure proposte sono le seguenti: sovranità nazionale delle risorse naturali; riduzione del divario tra prezzi dei prodotti grezzi e di quelli manufatti; regolazione dei prezzi internazionali delle materie prime; intensificazione dei rapporti commerciali privilegiati con i paesi sviluppati; normalizzazione del sistema monetario internazionale; stimolo all'esportazione industriale dei prodotti dei paesi in via di sviluppo.
 
-**O**
+## O
 
 **Opinione pubblica** (dal lat. *opinio, -onis* concetto che ci si fa di una cosa) Il sentire o la valutazione su cui coincide la generalità delle persone a proposito di determinati argomenti. Esprime l'interesse (o gli interessi) pubblico ed esercita influenza sul comportamento individuale, sulla posizione dei gruppi sociali e sulla politica nazionale e internazionale.
 
@@ -1022,7 +1022,7 @@ Si distingue l'ozio attivo, quello in cui qualcuno svolge un'attività creativa 
 
 Il Nuovo Umanesimo ritiene necessario aumentare il volume dell'ozio, colmando il tempo libero di attività creative, innalzando il livello culturale, il riposo e il divertimento. Il problema dell'umanizzazione dell'ozio e dell'elevazione del suo contenuto è uno dei compiti essenziali delle attuali generazioni.
 
-**P**
+## P
 
 **Pacifismo** (dal fr. pacifisme der. di pacifique; cfr. lat. *pax, pacis*, pace e *facere*, fare) Principio morale e politico che riconosce la vita umana come valore sociale ed etico supremo e che vede nel mantenimento della pace tra i gruppi etnici, religiosi e sociali, tra le nazioni e i blocchi di Stati, il proprio ideale supremo. Prevede il rispetto della dignità umana, dei gruppi e dei popoli, e dei diritti umani in generale. Contribuisce alla comprensione reciproca tra persone di diverse culture e generazioni. Rifiuta la diffidenza, l'odio e la violenza.
 
@@ -1182,7 +1182,7 @@ In Spagna, le cooperative Mondragón dei Paese Baschi costituiscono uno dei casi
 
 Sono numerosi gli autori che fanno parte di questa corrente. Quasi tutti hanno conosciuto l'influenza di F. Brentano e del metodo fenomenologico di E.Husserl. Le opere di Jaspers, di Merleau-Ponty, di Sartre e di Binswanger sono universalmente conosciute. Come corrente psichiatrica, la “terza scuola di Vienna” di Frankl si inscrive in questa corrente. Esistono anche metodi di lavoro psicologico come quello esposto da L. Ammann nel suo sistema di autoliberazione. Molte opere di psicologia umanista sono orientate verso la psicologia sociale.
 
-**Q**
+## Q
 
 **Qualità della vita** Il più astratto e complesso criterio di ⎝bene sociale dei cittadini, reale o auspicato. Vi si includono di solito gli indici del livello di vita, le condizioni sanitarie, la situazione ecologica, le condizioni di lavoro, il grado d'istruzione, lo sviluppo culturale ed anche la valutazione del senso generale della vita e l’interesse per essa.
 
@@ -1192,7 +1192,7 @@ In ogni civiltà e in ogni fase della storia si forma la comprensione della qual
 
 Il Nuovo Umanesimo pone lo sviluppo della questione femminile come imprescindibile nel processo di umanizzazione della società. La questione femminile non può rimanere all'interno di organizzazioni più o meno umanitarie, ma deve assumere il carattere di ⎝fronte d'azione a partire dalle sue caratteristiche e con molteplici collegamenti con altri fronti antidiscriminatori.
 
-**R**
+## R
 
 **Radicalismo** (dal. lat. *radix, -icis*, radice) Corrente che si propone di riformare profondamente l'ordine politico, scientifico, morale e religioso e si oppone alla posizione possibilista. Nella vita politica dei paesi europei e americani del XIX e del XX secolo appaiono i partiti radicali storici, che si schieravano sul versante di sinistra del movimento democratico e consideravano i liberali come versante di destra. I radicali difendevano i principi repubblicani del suffragio universale, dell'istruzione laica, del progredire della legislazione sociale e di altri diritti umani. I radicali presero parte a varie rivoluzioni politiche, formando alleanze politiche con i socialisti e partecipando attivamente alla lotta contro il fascismo e il totalitarismo in generale, battendosi per la modernizzazione della società.
 
@@ -1286,7 +1286,7 @@ Il ruolo sociale ha aspetti psicologici e sociologici. Ogni individuo svolge un 
 
 Dal punto di vista della ⎝psicologia umanista, il gioco dei ruoli è il sistema di strutture di comportamento di un individuo che forma i diversi strati della sua personalità.
 
-**S**
+## S
 
 **Scelta** (femm. sostantiv. di scelto, dal lat. volg. \*(*e)xeltus*, a fronte della forma class. *electus*, p. pass. di *eligere*, scegliere, col pref. *ex*-, da) Decisione che si assume tra due o più opzioni. La possibilità di scelta rivela il grado di ⎝libertà nelle azioni umane. Per il Nuovo Umanesimo ogni scelta si effettua in condizioni determinate e di conseguenza si può parlare di libertà in una precisa situazione e non in termini astratti. Il fatto di eludere o rinviare la scelta è a sua volta una scelta.
 
@@ -1444,7 +1444,7 @@ La visione dello strutturalismo avrebbe sperimentato grandi progressi approfonde
 
 Per il Nuovo Umanesimo, il superamento del vecchio da parte del nuovo è una tendenza generale dello sviluppo universale. Nel caso della società, questa tendenza si esprime nella dialettica generazionale in cui finiscono per prevalere le generazioni più giovani (⎝generazioni); nella coscienza, si esprime nella dialettica temporale in cui prevale il tempo futuro; nella storia, si esprime come il superamento dei momenti attuali da parte di altri più complessi che avanzano verso un futuro irreversibile. È nella ⎝destrutturazione di ogni sistema che si verifica il superamento del vecchio da parte del nuovo. Tuttavia, gli elementi più progrediti della fase precedente entrano a far parte del nuovo passaggio evolutivo mentre si perdono gli elementi che non si adattano al mutamento di situazione.
 
-**T**
+## T
 
 **Tecnica** (f. sostantiv. di tecnico, dal lat. *technicus*, dal gr. *tekhnikós*, da *tékhne*, l'arte, il mestiere) Non si deve confondere la ⎝scienza con l'insieme delle applicazioni pratiche che da essa deriva e che si definisce tecnica. Tuttavia, la scienza e la tecnica sono connesse e si implicano l'una con l'altra. Attualmente, si utilizza questo vocabolo per riferirsi all'insieme dei mezzi tendenti a perfezionare i sistemi di conseguimento o di elaborazione dei prodotti. Sulla base della velocità e della qualità del cambiamento sperimentato si può parlare di evoluzione o rivoluzione tecnica. A sua volta, si intende come tecnologia lo studio dei mezzi, delle tecniche e dei procedimenti impiegati nei diversi rami della produzione in generale e dell'industria in particolare. Per il Nuovo Umanesimo lo sviluppo della tecnica dipende non soltanto della precedente accumulazione di conoscenze e di pratiche sociali, ma anche dalla direzione del processo di una determinata società che inoltre, nel momento attuale, si trova in contatto con la società mondiale (⎝mondializzazione). Indipendentemente dalle condizioni materiali, le idee di previsione e di pianificazione del futuro influiscono in modo decisivo sugli sviluppi tecnologici del momento presente. Di fronte a uno stesso mezzo materiale si possono scegliere diverse linee di sviluppo tecnico con risultati a loro volta diversi. Le tecnologie alternative si impongono con forza sempre maggiore, dato il limite a cui sono giunti alcuni avanzamenti materiali che non hanno tenuto in conto il rinnovamento delle risorse, il che rende difficile seguire questa direzione senza provocare danni irreparabili all'ambiente che, in definitiva, tendono a frenare lo stesso progresso tecnologico.
 
@@ -1488,7 +1488,7 @@ Esistono varie forme e manifestazioni del totalitarismo, basate sulle idee del f
 
 Il Nuovo Umanesimo condanna tutte le manifestazioni di totalitarismo come regime e ideologia violenti e oppressivi e chiama alla lotta contro il soffocamento della dignità umana. L'umanesimo è il contrario del totalitarismo e crea un ambiente di resistenza a quel sistema inumano, corrodendone le basi e indicando i metodi per combatterlo.
 
-**U**
+## U
 
 **Ubicazione personale** Attualmente si mette in discussione tutto ciò che dà riferimenti personali, sia nell'azione sia nel posizionamento psicologico di fronte al mondo in continuo mutamento. La crisi di “modelli” di vita riguarda questo problema. In una delle *Lettere ai miei amici*, Silo presenta una sintesi di alcune sue osservazioni sviluppate in precedenza. Sebbene possa apparire insufficiente in sede esplicativa, è tuttavia opportuno riproporla qui. Dice: “1. Nel mondo è in atto una veloce trasformazione, determinata dalla rivoluzione tecnologica, che si scontra con le strutture stabilite e con la formazione e le abitudini di vita delle società e degli individui. 2. Lo sfasamento che ne deriva genera crisi sempre più profonde in tutti i campi; niente lascia supporre che questo sfasamento si ridurrà; sembra, al contrario, che tenderà ad aumentare. 3. Essendo gli avvenimenti imprevedibili, ci diventa impossibile capire quale direzione prenderanno le cose, le persone che ci circondano e, in definitiva, la nostra stessa vita. 4. Molte cose che pensavamo e credevamo non ci servono più. Né possiamo attenderci soluzioni da una società, da istituzioni o da singoli individui che soffrono dello stesso male. 5. Se decidiamo di agire per far fronte a questi problemi, dovremo dare direzione alla nostra vita provando a rendere coerenti tra loro ciò che pensiamo, sentiamo e facciamo. Dal momento che non viviamo isolati, la coerenza dovrà applicarsi ai rapporti con gli altri, che tratteremo nello stesso modo che desideriamo per noi. Queste due proposte non possono essere messe in pratica rigorosamente ma rappresentano la direzione di cui abbiamo bisogno, soprattutto se le utilizziamo come punti di riferimento permanenti e se diventano sempre più sentite.
 
@@ -1576,7 +1576,7 @@ Gli umanisti non vogliono padroni; non vogliono dirigenti né capi, e non si sen
 
 Ma tra le aspirazioni degli umanisti e la realtà del mondo d’oggi si è alzato un muro. E’ ormai giunto il momento di abbattere questo muro. Per farlo è necessaria l’unione di tutti gli umanisti del mondo.
 
-**I. Il Capitale mondiale**
+### I. Il Capitale mondiale
 
 Ecco la grande verità universale: il denaro è tutto. Il denaro è governo, è legge, è potere. E’, nel fondo, sopravvivenza. Ma è anche l’Arte,  la Filosofia, la Religione. Niente si fa senza denaro; niente si può senza denaro. Non ci sono rapporti personali senza denaro. Non c’è intimità senza denaro, e perfino una serena solitudine dipende dal denaro.
 
@@ -1596,7 +1596,7 @@ A chi poi obietta che regolamentare il capitale così com’è regolamentato il 
 
 Gli umanisti sentono la necessità di agire non solo nel campo del lavoro ma anche in quello politico per impedire che lo Stato sia uno strumento del capitale finanziario mondiale, per stabilire un equo rapporto tra i fattori della produzione e per restituire alla società l’autonomia che le è stata sottratta.
 
-**II. La democrazia formale e la democrazia reale**
+### II. La democrazia formale e la democrazia reale
 
 L’edificio della Democrazia si è gravemente deteriorato per l’incrinarsi dei pilastri sui quali poggiava: l’indipendenza dei poteri, la rappresentatività e il rispetto delle minoranze.
 
@@ -1612,7 +1612,7 @@ Ma anche all’interno di un paese esistono intere provincie, regioni o autonomi
 
 In definitiva, porre al centro dell’attenzione il tema del capitale e del lavoro, il tema della Democrazia reale e l’obiettivo della decentralizzazione dell’apparato statale, significa indirizzare la lotta politica verso la creazione di un nuovo tipo di società. Una società flessibile ed in costante cambiamento, in sintonia con le necessità dinamiche dei popoli che oggi sono soffocati dalla dipendenza.
 
-**III. La posizione umanista**
+### III. La posizione umanista
 
 L’azione degli umanisti non si ispira a teorie fantasiose su Dio, sulla Natura, sulla Società o sulla Storia. Parte dai bisogni della vita che consistono nell’allontanare il dolore e nell’avvicinare il piacere. Ma nella vita umana, a tali bisogni si aggiunge quello di immaginare continuamente il futuro sulla  spinta dell’esperienza passata e dell’intenzione di migliorare la situazione presente. L’esperienza umana non è semplicemente il prodotto della selezione o dell’accumulazione naturale e fisiologica, come accade in tutte le altre specie; è invece esperienza sociale e personale volta a vincere il dolore nel presente e ad evitarlo nel futuro. Il lavoro umano, che si concretizza nelle produzioni sociali, passa, trasformandosi, di generazione in generazione, in una continua lotta per il miglioramento delle condizioni naturali, in cui va incluso lo stesso corpo umano. E’ per questo che l’essere umano deve essere inteso come un essere storico che trasforma il mondo e la sua stessa natura attraverso l’attività sociale. Ed ogni volta che un individuo od un gruppo umano si impone sugli altri con la violenza non fa che fermare la storia trasformando le vittime di tale violenza in oggetti “naturali”. La natura non ha intenzioni; pertanto, negare la libertà e l’intenzionalità degli altri significa trasformarli in oggetti naturali, in oggetti da utilizzare.
 
@@ -1628,7 +1628,7 @@ Risulta così tracciata la linea di demarcazione tra l’Umanesimo e l’Anti-um
 
 Poiché si basa sulla libertà di scelta, l’Umanesimo possiede l’unica etica valida nel momento attuale. Allo stesso modo, poiché crede nelle intenzioni e nella libertà, distingue tra errore e malafede, tra colui che sbaglia e colui che tradisce.
 
-**IV. Dall’umanesimo ingenuo all’umanesimo cosciente**
+### IV. Dall’umanesimo ingenuo all’umanesimo cosciente
 
 E’ nella base sociale, è nei luoghi in cui i lavoratori risiedono o svolgono la loro attività che l’Umanesimo deve trasformare la semplice protesta in una forza cosciente che abbia come obiettivo la trasformazione delle strutture economiche.
 
@@ -1638,7 +1638,7 @@ In larghi strati di docenti e studenti, normalmente sensibili alle ingiustizie, 
 
 Di fronte alla sofferenza umana numerose organizzazioni lanciano l’invito ad agire in modo disinteressato a favore degli emarginati o dei discriminati. In determinate occasioni, associazioni, gruppi di volontariato e consistenti fasce della popolazione si mobilitano e cercano di dare un contributo positivo. Senza dubbio, proprio il fatto di denunciare problemi di questo tipo costituisce di per sé un contributo. Ma tali gruppi non impostano la loro azione nel quadro di una trasformazione delle strutture che danno origine ai mali che denunciano. Pertanto un tale atteggiamento rientra più nel campo dell’Umanitarismo che in quello dell’Umanesimo cosciente. Comunque le denunce e le azioni concrete che esso porta avanti sono degne di essere approfondite e potenziate.
 
-**V. Il campo dell’anti-umanesimo**
+### V. Il campo dell’anti-umanesimo
 
 A misura che le forze mobilitate dal grande capitale soffocano i popoli sorgono ideologie incoerenti che crescono sfruttando il malessere sociale, malessere che incanalano verso falsi colpevoli. Alla base di queste forme di neo-fascismo c’è una profonda negazione dei valori umani. Anche in certe correnti ecologiste devianti succede qualcosa d’analogo, visto che privilegiano la natura rispetto all’uomo. Esse non sostengono più che il disastro ecologico è propriamente tale perché mette in pericolo l’umanità: lo è perché l’essere umano ha attentato contro la Natura. Secondo alcune di queste correnti, l’essere umano è un essere infetto che in quanto tale infetta la Natura. Per loro sarebbe stato meglio che la medicina non avesse avuto alcun successo nella lotta contro le malattie e per prolungare la vita. “Prima la terra!” urlano in modo isterico, richiamandoci alla memoria i proclami del nazismo. Da qui alla discriminazione delle culture che contaminano, degli stranieri che sporcano ed inquinano, il passo è breve. Anche queste correnti rientrano nel campo dell’Anti-umanesimo, visto che alla loro base c’è il disprezzo per l’essere umano. I loro mentori disprezzano se stessi ed in questo riflettono le tendenze nichiliste e suicide oggi di moda.
 
@@ -1648,7 +1648,7 @@ Non è necessario dilungarsi troppo sulle Destre intese come strumenti politici 
 
 Sarebbe impossibile fare un inventario completo dei trucchi, degli strumenti, dei modi e delle espressioni utilizzate dall’Anti-umanesimo. In ogni caso, un’opera di chiarificazione delle tendenze anti-umaniste più nascoste permetterà a molti umanisti, per così dire ingenui o spontanei, di rivedere le proprie concezioni ed il significato della propria attività sociale.
 
-**VI. I fronti d’azione umanista**
+### VI. I fronti d’azione umanista
 
 L’Umanesimo organizza fronti d’azione nei luoghi di residenza, nel mondo del lavoro, nel mondo sindacale, politico e culturale con l’intento di trasformarsi, poco a poco, in un movimento a carattere sociale. Con queste attività esso cerca di creare le condizioni per integrare forze diverse, gruppi ed individui progressisti senza che questi perdano la loro identità e le loro caratteristiche particolari. L’obiettivo del movimento umanista è quello di promuovere l’unione tra forze che possano influire sempre di più su vasti settori della popolazione e di orientare con la sua azione la trasformazione sociale.
 
@@ -1674,7 +1674,7 @@ Attualmente, l'utopismo è proprio delle varie scuole filosofiche di tendenza um
 
 Ma nella vita reale i tentativi artificiali di realizzare l'ideale utopico “qui e adesso”, senza prendere in considerazione circostanze precise e tendenze dello sviluppo di determinate società, hanno generato numerosi abusi di potere e numerose vittime umane. Questa triste esperienza si riflette nella letteratura critica sotto forma di “antiutopie”.
 
-**V**
+## V
 
 **Violenza** (dal lat. *violentia*, der. di *violentus*, violento, da riconnettersi a *vis*, forza) È il modo più semplice, frequente ed efficace per conservare il potere e la supremazia, per imporre la propria volontà ad altri, per usurpare il potere, la proprietà e anche le vite altrui. Secondo Marx, la violenza è “la levatrice della storia”, cioè: tutta la storia dell'umanità, compreso il progresso, deriva dalla violenza, dalle guerre, dagli espropri di terre, dai complotti, dagli omicidi, dalle rivoluzioni ecc. Quell'autore afferma che tutti i problemi importanti nella storia si risolvevano di solito con la forza. L'intelligenza, le ragioni o le riforme svolgevano un ruolo subordinato. In questo senso Marx ha ragione; tuttavia, non ha ragione nella misura in cui assolutizza il ruolo della violenza, negando i vantaggi dell'evoluzione senza violenza. Non ha ragione neppure quando giustifica la violenza con una finalità nobile (sebbene egli stesso abbia spesso affermato che nessuna buona ragione può giustificare mezzi malvagi per conseguirla). I sostenitori della violenza di ogni segno la giustificano come mezzo per ottenere risultati “buoni” o “utili”. Tale prospettiva è pericolosa ed equivoca poiché conduce all'apologia della violenza e al rifiuto dei mezzi nonviolenti.
 
@@ -1686,7 +1686,7 @@ Se analizziamo la sfera di vita della società contemporanea, ci troviamo sempre
 
 Quando si parla di violenza, si fa generalmente allusione alla violenza fisica in quanto questa è l'espressione più evidente dell'aggressione corporale. Altre forme di violenza, come quella economica, razziale, religiosa, sessuale ecc. in varie situazioni possono agire nascondendo il proprio carattere e sfociando, in definitiva, nell'assoggettamento dell'intenzione e della libertà umane. Quando queste forme si rivelano in modo manifesto, si esercitano anche attraverso la coazione fisica. Correlativa ad ogni forma di violenza è la ⎝discriminazione.
 
-**LISTA DI PAROLE E RELAZIONI**
+## LISTA DI PAROLE E RELAZIONI
 
 1\. (\*): *vedere l'articolo indicato dall'asterisco*;
 
@@ -2006,7 +2006,7 @@ Dogmatismo
 
 *Citato in: Autoritarismo; Rinascimento; Umanesimo cristiano*.
 
-**E**
+### E
 
 Ecologia
 
