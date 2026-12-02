@@ -418,7 +418,7 @@ http://silo.net/
 
 **Insieme:** Rilasso il mio corpo, il mio cuore e la mia mente.
 
-*Se possibile, i partecipanti stanno seduti. L’Aiutante si alza in piedi e cita un Principio o un pensiero tratto da “Lo Sguardo interno”, adatto alla circostanza, invitando a meditare su di esso. Passano alcuni minuti e alla fine l’Ufficiante, in piedi, legge lentamente le seguenti frasi, soffermandosi su ognuna di esse: *
+*Se possibile, i partecipanti stanno seduti. L’Aiutante si alza in piedi e cita un Principio o un pensiero tratto da “Lo Sguardo interno”, adatto alla circostanza, invitando a meditare su di esso. Passano alcuni minuti e alla fine l’Ufficiante, in piedi, legge lentamente le seguenti frasi, soffermandosi su ognuna di esse:* 
 
 **Ufficiante:** Rilassa completamente il tuo corpo ed acquieta la mente…
 
@@ -442,7 +442,7 @@ Senti la Forza e la sua luminosità interna...
 
 Lascia che si manifesti liberamente...
 
-**Aiutante:** Con questa Forza che abbiamo ricevuto, concentriamo la mente sul compimento di ciò di cui abbiamo realmente bisogno:* *
+**Aiutante:** Con questa Forza che abbiamo ricevuto, concentriamo la mente sul compimento di ciò di cui abbiamo realmente bisogno: 
 
 *Invita tutti a mettersi in piedi per fare la Richiesta. Poi passa un po’ di tempo.*
 
@@ -566,7 +566,7 @@ In altre parole. Questa cerimonia pone due esseri umani nella situazione di affr
 
 Noi non sposiamo, sono loro che si sposano di fronte alla nostra comunità. 
 
-**Ufficiante:** E affinché questa cerimonia sia propria e vera, chiediamo; *(rivolgendosi a uno dei due)*Che cosa è per te questo matrimonio?
+**Ufficiante:** E affinché questa cerimonia sia propria e vera, chiediamo; (*rivolgendosi a uno dei due*)Che cosa è per te questo matrimonio?
 
 *Chi ha ricevuto la domanda spiega ad alta voce...*
 
@@ -578,11 +578,11 @@ Noi non sposiamo, sono loro che si sposano di fronte alla nostra comunità. 
 
 ## ASSISTENZA
 
-*Questa è una cerimonia di grande affetto ed esige che chi la fa dia il meglio di sé. *
+*Questa è una cerimonia di grande affetto ed esige che chi la fa dia il meglio di sé.* 
 
-*La cerimonia può essere ripetuta a richiesta dell’interessato o di chi si occupa di lui. *
+*La cerimonia può essere ripetuta a richiesta dell’interessato o di chi si occupa di lui.* 
 
-*L’Ufficiante da solo con il moribondo. *
+*L’Ufficiante da solo con il moribondo.* 
 
 *Qualunque sia l’apparente stato di lucidità o di incoscienza del moribondo, l’Ufficiante si avvicina a lui parlando lentamente, con voce soave e chiara.*
 

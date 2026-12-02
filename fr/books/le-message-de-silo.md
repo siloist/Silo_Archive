@@ -635,7 +635,7 @@ perdue. On exprima aussi alors une grande vérité intérieure.*
 on fit erreur ou on mentit.*
 
 *Inversement le monde extérieur, confondu avec le regard intérieur,
-oblige ce dernier à parcourir de nouveaux chemins. *
+oblige ce dernier à parcourir de nouveaux chemins.* 
 
 *Ainsi, aujourd'hui vole vers les étoiles le héros de cet âge. Il vole à
 travers des régions jusqu'alors ignorées. Il vole vers l'extérieur de
@@ -958,7 +958,7 @@ les eaux des mille-couleurs coulent parmi des mélodies indéfinissables
 vers des prairies et des plateaux cristallins…
 
 Ne crains pas la pression de la Lumière qui t'éloigne de plus en plus
-fortement de son centre. Absorbe-la comme si elle**était un liquide ou
+fortement de son centre. Absorbe-la comme si elle était un liquide ou
 un vent car en elle, assurément, est la vie.
 
 Lorsque, dans la grande chaîne montagneuse, tu trouves la cité cachée,
@@ -1012,7 +1012,7 @@ Paix dans le cœur, lumière dans la compréhension !
 
 *La Reconnaissance est une cérémonie d’inclusion dans la Communauté.
 Inclusion par des expériences communes, par des idéaux, des attitudes et
-des procédés partagés. *
+des procédés partagés.* 
 
 *Elle est réalisée à la demande d’un ensemble de personnes et après un
 Office. Ceux qui participent doivent disposer du texte écrit.*
