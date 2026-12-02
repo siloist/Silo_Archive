@@ -46,5 +46,15 @@ Texts taken from silo.net also keep its old `id`, `group`, `date` and `place`.
 
 `catalog.yaml` and `llms.txt` are generated: after changing the front matter of a text, run `python3 scripts/catalog.py`.
 
+## Checks
+
+A GitHub Action runs two scripts on every pull request. Run them before you push:
+
+```
+pip install -r scripts/requirements.txt
+python3 scripts/check.py            # front matter, permalinks, footnotes, emphasis, doubled passages, originals
+python3 scripts/catalog.py --check  # catalog.yaml and llms.txt are up to date
+```
+
 ## Collaboration
 this project is maintained at [https://github.com/Siloist/Silo_Archive](https://github.com/siloist/Silo_Archive) by Stefano Cecere <https://github.com/stefanocecere/>
