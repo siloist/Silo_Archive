@@ -20,7 +20,9 @@ converted_by: markdownforge (textutil+pandoc)
 
 © Silo 2002.
 
-Opere Complete, Volume I. Multimage, Associazione Editoriale. Torino, 2.000. **AL LETTORE**
+Opere Complete, Volume I. Multimage, Associazione Editoriale. Torino, 2.000.
+
+## AL LETTORE
 
 Questo libro raccoglie i testi dei discorsi pronunciati da Silo in varie occasioni nell’arco di quasi trent’anni.
 
@@ -32,13 +34,13 @@ I testi che seguono sono trascrizioni di appunti e di registrazioni audio e vide
 
 I Curatori
 
-**LA GUARIGIONE DELLA SOFFERENZA**
+### LA GUARIGIONE DELLA SOFFERENZA
 
-PUNTA DE VACAS, MENDOZA, ARGENTINA
+##### PUNTA DE VACAS, MENDOZA, ARGENTINA
 
-4 MAGGIO 1969
+##### 4 MAGGIO 1969
 
-**Note**:
+#### Note:
 
 *1. La dittatura militare argentina aveva proibito lo svolgimento di ogni genere di manifestazioni pubbliche nelle città. Si decise allora di tenere questo discorso in un luogo desolato al confine tra Cile e Argentina, conosciuto con il nome di Punta de Vacas. Già dalle prime ore dell’alba le autorità si disposero a controllarne le vie di accesso: erano chiaramente visibili le postazioni delle mitragliatrici e dappertutto c’erano automezzi militari ed uomini armati. Per accedere al luogo del discorso si era obbligati ad esibire un documento di identità ed a fornire altri dati personali, il che creò non pochi problemi tra i militari e la stampa internazionale. Finalmente, nel meraviglioso scenario delle montagne coperte di neve, Silo iniziò a parlare davanti ad un auditorio di circa duecento persone. La giornata era fredda e soleggiata. Verso mezzogiorno tutto era finito*.
 
@@ -78,13 +80,13 @@ Fratello mio: segui regole semplici, come sono semplici queste pietre, questa ne
 
 A te, fratello mio, lancio questa speranza; questa speranza di gioia, questa speranza di amore affinché tu elevi il tuo cuore ed elevi il tuo spirito, ed affinché non dimentichi di elevare il tuo corpo.
 
-**L’AZIONE VALIDA**
+### L’AZIONE VALIDA
 
-LAS PALMAS DE GRAN CANARIA, SPAGNA
+##### LAS PALMAS DE GRAN CANARIA, SPAGNA
 
-29 SETTEMBRE 1978
+##### 29 SETTEMBRE 1978
 
-INTERVENTO IN UN GRUPPO DI STUDIO
+#### INTERVENTO IN UN GRUPPO DI STUDIO
 
 Qual è l’azione valida? A questa domanda si è risposto, o si è cercato di rispondere, in diversi modi, e quasi sempre rifacendosi al criterio della bontà o malvagità dell’azione. In altre parole, si è cercato di rispondere al problema della validità dell’azione facendo appello a ciò che fin dall’antichità si conosce come etica o morale. Per molti anni noi ci siamo preoccupati di raccogliere le diverse risposte su che cosa fosse morale e che cosa immorale, su che cosa fosse il bene e che cosa il male. Ma il nostro interesse fondamentale era sapere in che senso un’azione potesse essere considerata valida. Le risposte da noi raccolte erano di vario genere: religiose, giuridiche, ideologiche; ma tutte affermavano che bisognava fare le cose in un certo modo ed evitare di farle in un certo altro. Per noi era molto importante riuscire ad ottenere delle risposte chiare su questo punto: molto importante dal momento che l’essere umano si costruisce modi di vivere diversi a seconda della direzione che dà alle sue attività. Nella vita umana tutto dipende dalla direzione presa. Se il mio modo di pormi rispetto al futuro è di un certo tipo, il mio presente ne risulterà influenzato. Pertanto, le domande su ciò che è valido e ciò che non lo è, su ciò che è bene e su ciò che è male, non riguardano solo il futuro dell’essere umano ma anche il suo presente; e non riguardano solo l’individuo ma anche le collettività ed i popoli.
 
@@ -136,13 +138,13 @@ Voi conoscete la differenza che esiste tra gli atti cosiddetti catartici e quell
 
 Le azioni che si compiono nel mondo non sono tutte uguali. Ci sono azioni dalle quali si ricava una sensazione di unità interiore ed azioni che danno una sensazione di disintegrazione. Se lo si studia attentamente alla luce di quanto sappiamo sui procedimenti catartici e trasferenziali, il tema dell’azione nel mondo e delle sue relazioni con l’integrazione e lo sviluppo dei contenuti risulterà molto più chiaro. Ma, in ogni caso, questo lavoro di descrizione di circuiti psichici finalizzato a comprendere il significato dell’azione valida risulta essere qualcosa di complesso. Nel frattempo l’amico di cui parlavamo prima continua a ripetersi: “Ed io che faccio?”. Noi sperimentiamo come un’azione unitiva e di grande valore il portare a chi sta seduto sul bordo del marciapiede, senza punti di riferimento nella vita, queste cose di cui abbiamo qualche conoscenza, tradotte però in parole semplici ed in semplici fatti. Se nessuno farà questo per quell’uomo lo faremo noi, così come faremo tante altre cose per vincere il dolore e la sofferenza. E agendo in questo modo, lavoreremo anche per noi stessi.
 
-**L’ENIGMA DELLA PERCEZIONE**
+### L’ENIGMA DELLA PERCEZIONE
 
-Las Palmas De Gran Canaria, Spagna
+##### Las Palmas De Gran Canaria, Spagna
 
-1 ottobre 1978
+##### 1 ottobre 1978
 
-INTERVENTO IN UN GRUPPO DI STUDIO
+#### INTERVENTO IN UN GRUPPO DI STUDIO
 
 Duemila anni orsono, in una lezione magistrale di Psicologia Descrittiva, il Buddha affrontò uno dei problemi più importanti riguardanti la percezione e la coscienza che la osserva basandosi su un metodo di vissuti. La Psicologia Descrittiva è estremamente diversa dalla psicologia occidentale ufficiale che si preoccupa, invece, di fornire delle spiegazioni sui fenomeni psichici. Se sfogliate un trattato di psicologia, vi renderete conto del fatto che per ogni fenomeno preso in esame viene riportata una grande quantità di spiegazioni, ma mai viene fornito il corretto vissuto del fenomeno stesso. Da questo deriva che le diverse correnti psicologiche finiscono per dare spiegazioni dei fenomeni psichici sempre differenti, che dipendono dai cambiamenti che le loro concezioni e i loro dati subiscono nel corso del tempo e dall’ampliarsi o dal restringersi delle loro conoscenze. Di fatto se prendiamo un trattato di psicologia di cent’anni fa, vi riscontriamo una serie di ingenuità che oggi sarebbero considerate inammissibili. Questo tipo di psicologia priva di un centro proprio è debitrice, in grande misura, dei risultati ottenuti da altre scienze. Certo, una spiegazione neurofisiologica dei fenomeni della coscienza può essere interessante e costituire un progresso; ma presto ci troveremo a fare i conti con una spiegazione più complessa. E’ indubbio che la conoscenza, relativamente alle spiegazioni, progredisca comunque; ma tali spiegazioni nulla aggiungono e nulla tolgono alla descrizione del fenomeno in sé. Invece una descrizione corretta effettuata oltre venticinque secoli fa ci consente di assistere alla comparsa del fenomeno mentale esattamente come se ci fosse offerta oggi. Analogamente una descrizione corretta fornita oggi sarà utile, senza alcun dubbio, per lungo tempo a venire. Questo genere di psicologia, che è descrittiva e non esplicativa (sempre che una spiegazione non sia ineludibile), si basa su vissuti che sono gli stessi per tutti coloro che ascoltano la descrizione. E’ come se descrizioni di questo tipo rendessero gli uomini tutti contemporanei, nonostante essi possano essere estremamente distanti nel tempo, o tutti conterranei, no-nostante possano essere altrettanto distanti nello spazio. Un tal genere di psicologia costituisce inoltre un gesto di avvicinamento a tutte le culture (per quanto diverse esse siano), poiché non mette in evidenza le differenze, né pretende di imporre alle altre lo schema proprio di una cultura. Si tratta di una psicologia che avvicina gli esseri umani, che non li fa sentire differenti. Essa costituisce, insomma, un apporto importante alla comprensione tra i popoli.
 
@@ -222,11 +224,11 @@ Abbiamo esaminato quattordici punti: nel primo abbiamo studiato la collocazione 
 
 Da quanto abbiamo detto si possono trarre innumerevoli conseguenze.
 
-**IL SENSO DELLA VITA**
+### IL SENSO DELLA VITA
 
-CITTA’ DEL MESSICO, MESSICO 10 OTTOBRE 1980
+##### CITTA’ DEL MESSICO, MESSICO 10 OTTOBRE 1980
 
-SCAMBIO DI OPINIONI CON I MEMBRI DI UN GRUPPO DI STUDIO
+#### SCAMBIO DI OPINIONI CON I MEMBRI DI UN GRUPPO DI STUDIO
 
 Vi ringrazio per avermi offerto l’opportunità di discutere con voi alcuni punti di vista che si riferiscono ad aspetti rilevanti della nostra concezione della vita umana. Dico discutere perché questa non sarà una dissertazione ma uno scambio di opinioni.
 
@@ -334,13 +336,13 @@ Tra le migliaia e migliaia di donne e di uomini che, fianco a fianco, lavorano c
 
 Evitare di proclamare le proprie certezze non è coraggioso, ma tentare di imporle non è degno della vera solidarietà.
 
-**IL VOLONTARIO**
+### IL VOLONTARIO
 
-CITTA’ DEL MESSICO, MESSICO
+##### CITTA’ DEL MESSICO, MESSICO
 
-11 OTTOBRE 1980
+##### 11 OTTOBRE 1980
 
-COMMENTO DURANTE UNA PAUSA DI UN GRUPPO DI STUDIO
+#### COMMENTO DURANTE UNA PAUSA DI UN GRUPPO DI STUDIO
 
 Sembra che molte persone che lavorano nel nostro Movimento abbiano, per così dire, dei precedenti, nel senso che hanno alle spalle esperienze di volontariato di vario genere (non di volontarismo, che è ben altra cosa). In effetti sembra esserci tra di noi una grande quantità di assistenti sociali, di infermiere, di maestri, cioè di persone che, pur svolgendo un’attività remunerata, non paiono sentirsi veramente ricompensate dal denaro che ricevono per il loro lavoro. Indubbiamente, se venissero pagate male, protesterebbero più di altre per essere pagate meglio; ma la spinta che sta alla base delle loro attività non si ferma in loro stesse ma va oltre, va verso gli altri; solo in un secondo momento, per via dei problemi quotidiani che tutti conosciamo, apparirà il bisogno di essere pagate. Questo, d’altra parte, è naturale, dato che non camperanno certo d’aria! Ma che cosa vogliono dirci queste persone che, per quanto mal pagate, continuano a dedicarsi all’insegnamento? E queste altre che lavorano come assistenti sociali, che se la passano organizzando attività da cui nessuno sa che cosa ricaveranno? Pare proprio che nel nostro Movimento ci siano tantissime persone che provengono da esperienze di questo genere... C’è quello che ha organizzato un circolo di quartiere, quell’altro che da ragazzo ha messo in piedi non so che associazione... Sono proprio persone di questo tipo che, una volta entratevi, si dedicano in prima persona a far funzionare il nostro Movimento, ad organizzarne le attività. Per altri non è così: arrivano tra noi in altre condizioni, cercando altre cose; presto però comprendono il significato del nostro lavoro e finiscono anch’essi per attivarsi. Dunque sono molti quelli che si mettono in cammino con noi ricavando un senso dal nostro lavoro e trovandovi una giustificazione interiore. Certo, all’inizio si muovono secondo le tendenze che già avevano e facendo ricorso all’esperienza acquisita in precedenza in altri campi. Si tratta di un fatto ben osservabile, gli esempi non mancano. Non so come stiano le cose qui in Messico ma in tutte le altre parti del mondo sono tantissimi gli amici che rispondono a queste caratteristiche e nelle cui biografie troviamo precedenti di volontariato; e sono proprio essi, in genere, a dare impulso alle varie attività del nostro Movimento.
 
@@ -352,13 +354,13 @@ Noi pubblicamente rivendichiamo qualcosa di disprezzato. Rivendichiamo persone c
 
 Di questo passo i volontari finiscono per sentirsi umiliati e così il sistema prima o poi riesce ad inghiottirli; ma questo succede perché nessuno ha spiegato loro come stiano le cose. Essi sanno di essere diversi dagli altri ma non riescono a darsi una spiegazione di quel che fanno. Infatti se li prendiamo da parte e chiediamo loro: “Allora, spiegateci un po’ che cosa ci guadagnate”, iniziano a balbettare ed a scrollare le spalle avviliti, come se avessero qualcosa di vergognoso da nascondere. Nessuno ha chiarito loro le idee, nessuno li ha forniti degli strumenti necessari per spiegare a se stessi e agli altri la ragione per la quale offrono al mondo l’enorme potenziale di cui dispongono senza aspettare alcun compenso per sé. Il che, evidentemente, è davvero straordinario.
 
-**INTERVENTO ALLA MANIFESTAZIONE DI MADRID**
+### INTERVENTO ALLA MANIFESTAZIONE DI MADRID
 
-PALAZZO DELLO SPORT, MADRID, SPAGNA
+##### PALAZZO DELLO SPORT, MADRID, SPAGNA
 
-27 SETTEMBRE 1981
+##### 27 SETTEMBRE 1981
 
-**Nota**:
+#### Nota:
 
 *Invitato in vari paesi dalle locali sezioni della Comunità per lo Sviluppo Umano, Silo intraprese un tour mondiale di diffusione delle sue idee durante il quale partecipò a numerosi eventi pubblici. I suoi interventi furono accompagnati da quelli dei suoi amici Bittiandra Ayyappa, Saky Binudin, Petur Gudjonsson, Nicole Myers, Salvatore Puledda e Danny Zuckerbrot*.
 
@@ -388,13 +390,13 @@ Se la direzione della tua vita non è ancora cambiata, è necessario che la camb
 
 Per tutti voi: pace, forza e allegria!
 
-**LA COMUNITÀ AGRICOLA DI SRILANKA**
+### LA COMUNITÀ AGRICOLA DI SRILANKA
 
-INCONTRO CON L’ORDINE BUDDISTA (SANGHA) IN SARVODAYA,
+#### INCONTRO CON L’ORDINE BUDDISTA (SANGHA) IN SARVODAYA,
 
-COLOMBO, SRI LANKA
+##### COLOMBO, SRI LANKA
 
-20 OTTOBRE 1981
+##### 20 OTTOBRE 1981
 
 Saluto il Sangha - le sorelle, i fratelli, i membri anziani - e tutti i presenti.
 
@@ -464,11 +466,11 @@ Sappiamo che grande è la differenza tra dolore e sofferenza: il dolore è fisic
 
 Ma in questo mondo che è il dominio del percettivo, dell’immediato, in questo mondo di aggregati della coscienza, in cui la percezione illusoria e la memoria illusoria mi danno una coscienza illusoria ed una coscienza dell’io illusorio; in questo mondo, nel quale mi trovo provvisoriamente immerso, faccio di tutto perché venga vinto il dolore, perché la scienza e l’organizzazione sociale prendano una direzione che porti ad un miglioramento della vita umana. Ma comprendo anche che quando l’essere umano avrà *realmente* bisogno di vincere la sofferenza mentale bisognerà ricorrere a comprensioni che lacerino il velo di Maya, che lacerino l’illusione. Il retto cammino va però percorso da subito: nella compassione, aiutando a vincere il dolore.
 
-**INTERVENTO ALLA MANIFESTAZIONE DI BOMBAY**
+### INTERVENTO ALLA MANIFESTAZIONE DI BOMBAY
 
-SPIAGGIA DI CHOWPATTY, BOMBAY, INDIA
+##### SPIAGGIA DI CHOWPATTY, BOMBAY, INDIA
 
-1 NOVEMBRE 1981
+##### 1 NOVEMBRE 1981
 
 Da un piccolo villaggio contadino, ai piedi delle montagne più alte d’Occidente, nella lontana America del Sud, lanciammo il nostro primo messaggio.
 
@@ -502,13 +504,13 @@ Devi iniziare una vita nuova e devi avere fede nel fatto che puoi iniziarla. Per
 
 Per tutti pace, forza e allegria!
 
-**A PROPOSITO DELL’ UMANO**
+### A PROPOSITO DELL’ UMANO
 
-TORTUGUITAS, BUENOS AIRES, ARGENTINA
+##### TORTUGUITAS, BUENOS AIRES, ARGENTINA
 
-1 MAGGIO 1983
+##### 1 MAGGIO 1983
 
-INTERVENTO IN UN GRUPPO DI STUDIO
+#### INTERVENTO IN UN GRUPPO DI STUDIO
 
 Una cosa è la comprensione del fenomeno umano in generale ed un’altra, molto diversa, è l’esperienza personale dell’umanità dell’altro.
 
@@ -536,13 +538,13 @@ Fin quando non sperimenterò l’altro al di fuori del per-me, mi risulterà imp
 
 Sentire l’umano nell’altro è sentire la vita dell’altro in un meraviglioso arcobaleno multicolore, che tanto più si allontana quanto più ne voglio fermare, catturare, strappare l’espressione. Tu ti allontani e io mi sento confortato perché ho contribuito a spezzare le tue catene, a superare il tuo dolore e la tua sofferenza. E se vieni con me è perché ti costituisci, attraverso un atto libero, come essere umano, non perché sei semplicemente nato “umano”. Io sento in te la libertà e la possibilità di costituirti come essere umano. La tua libertà è il bersaglio dei miei atti. Allora neanche la morte fermerà le azioni che hai messo in marcia, perché sei essenzialmente tempo e libertà. Amo quindi dell’essere umano l’umanizzazione sempre più profonda. Ed in momenti di crisi, di cosificazione, di disumanizzazione come questi, amo la possibilità di una sua futura riabilitazione.
 
-**LA RELIGIOSITA’ NEL MONDO D’OGGI**
+### LA RELIGIOSITA’ NEL MONDO D’OGGI
 
-CASA SUIZA, BUENOS AIRES, ARGENTINA
+##### CASA SUIZA, BUENOS AIRES, ARGENTINA
 
-6 GIUGNO 1986
+##### 6 GIUGNO 1986
 
-**Nota**:
+#### Nota:
 
 *Come premessa a questa conferenza abbiamo scelto di pubblicare il breve intervento di presentazione pronunciato da uno dei membri fondatori de “La Comunità per lo Sviluppo Umano*”.
 
@@ -668,13 +670,13 @@ Non c’è altro. Molte grazie.
 
 12 La sigla IRA, originariamente, indicava l’Irish Republican Army (Esercito Irlandese Repubblicano), anche se in seguito si è giocato sulla possibilità di leggere la R come iniziale di Revolutionary: in ogni caso il modello di riferimento è quello dell’esercito, dell’armata, piuttosto che del Movimento di Liberazione (N.d.T.).
 
-**Presentazione di libri**
+## Presentazione di libri
 
-**ESPERIENZE GUIDATE**
+### ESPERIENZE GUIDATE
 
-ATENEO DI MADRID, SPAGNA
+##### ATENEO DI MADRID, SPAGNA
 
-3 MARZO 1989
+##### 3 MARZO 1989
 
 Il 2 maggio 1916, proprio qui a Madrid, e in questo stesso Ateneo, Ortega presentò Bergson. In quell’occasione spiegò come questa società, l’Ateneo, fosse un’istituzione in cui le idee venivano coltivate ed erano oggetto, per così dire, di culto. Poiché concordiamo con quel punto di vista, parleremo qui, nell’Ateneo, non di letteratura come sembrerebbe suggerire il carattere del libro che presentiamo, non di racconti o narrazioni (che pure costituiscono il materiale di questo lavoro) ma delle idee da cui tali racconti e narrazioni derivano.
 
@@ -798,11 +800,11 @@ Per noi l’immagine è un modo attivo di porsi, da parte della coscienza (come 
 
 Questo è tutto, molte grazie.
 
-**Umanizzare la Terra**
+### Umanizzare la Terra
 
-Centro Scandinavo, Reykjavik, Islanda
+##### Centro Scandinavo, Reykjavik, Islanda
 
-13 novembre 1989
+##### 13 novembre 1989
 
 Quest’opera, *Umanizzare la terra*, è composta in realtà da tre testi. Il primo, *Lo sguardo interno*, completato nel 1972, è stato corretto nel 1988. Il secondo, *Il paesaggio interno*, terminato nel 1981, ha subito alcune modifiche nel 1988. Infine, *Il paesaggio umano* è stato scritto nel corso del 1988. Si tratta dunque di tre lavori risalenti a epoche differenti ma che, come vedremo in seguito, sono legati tra loro da un intreccio di rapporti; inoltre, essi sviluppano un discorso in un certo qual modo unitario, cosa questa che ha permesso di montarli in sequenza. Per il momento, vorrei mi fosse permesso considerare l’opera da un punto di vista formale.
 
@@ -840,11 +842,11 @@ Questo è tutto, grazie.
 
 1 L’Hàvamàl costituisce una sezione dell’*Edda* *in poesia* cioè di quella parte dell’*Edda* che contiene il ciclo di racconti mitologici ed eroici dei popoli scandinavi. L’Hàvamàl (“Le parole di Colui che è in alto”) raccoglie i detti in cui si esprime la saggezza del dio Odino. Esso segue la parte cosmogonica o Völuspà (“La profezia della veggente”) nella quale appare l’immagine dello Yggdrasil (“L’Albero del Mondo”) e delle tre Norne, Urg, Verandi e Skuld, che come le Moire della mitologia greca allegorizzano il passato, il presente ed il futuro (N.d.T.).
 
-**CONTRIBUTI AL PENSIERO**
+### CONTRIBUTI AL PENSIERO
 
-CENTRO CULTURALE SAN MARTIN, BUENOS AIRES, ARGENTINA
+##### CENTRO CULTURALE SAN MARTIN, BUENOS AIRES, ARGENTINA
 
-4 OTTOBRE 1990
+##### 4 OTTOBRE 1990
 
 Commentare un libro come *Contributi al pensiero*, appena pubblicato, sembrerebbe implicare l’utilizzo di un linguaggio alquanto tecnico; ma pur se il presente materiale richiedesse di essere trattato in questo modo, è bene chiarire subito che in questa presentazione cercheremo di mettere in risalto i nodi principali dello scritto senza dar prova di un eccessivo rigore terminologico. La presentazione stessa, poi, sarà piuttosto breve.
 
@@ -920,11 +922,11 @@ In conclusione l’aver compreso il funzionamento della temporalità ci consente
 
 Questo è tutto. Grazie.
 
-**Miti-Radice Universali**
+### Miti-Radice Universali
 
-Centro Culturale S. Martin, Buenos Aires, argentina
+##### Centro Culturale S. Martin, Buenos Aires, argentina
 
-18 aprile 1991
+##### 18 aprile 1991
 
 Prima di iniziare il commento a *Miti-radice universali* vorrei chiarire i motivi che mi hanno spinto a scriverlo ed i rapporti che lo legano alle mie opere precedenti.
 
@@ -986,11 +988,11 @@ Nient’altro, molte grazie.
 
 2  L’autore si riferisce alla *Bibbia* e precisamente al *Libro di Isaia* (N.d.T.).
 
-**Pensiero ed opera letteraria**
+### Pensiero ed opera letteraria
 
-Teatro Gran Palace, Santiago del Cile, Cile
+##### Teatro Gran Palace, Santiago del Cile, Cile
 
-23 MAGGIO 1991
+##### 23 MAGGIO 1991
 
 Ringrazio innanzitutto la casa editrice Planeta ed i numerosi amici che mi hanno invitato a parlare su alcuni scritti pubblicati in questi giorni e ai quali è stata dedicata una nuova collana. E, ovviamente, ringrazio tutti voi per essere qui presenti.
 
@@ -1042,11 +1044,11 @@ Infine, per quanto attiene al significato degli atti umani, non crediamo che ess
 
 Nient’altro, molte grazie.
 
-**LETTERE AI MIEI AMICI**
+### LETTERE AI MIEI AMICI
 
-CENTRO CULTURALE ESTACION MAPOCHO, SANTIAGO DEL CILE, CILE
+##### CENTRO CULTURALE ESTACION MAPOCHO, SANTIAGO DEL CILE, CILE
 
-14 MAGGIO 1994
+##### 14 MAGGIO 1994
 
 Ringrazio le istituzioni che hanno organizzato questo Primo Incontro della Cultura Umanista per avermi cortesemente invitato a presentare qui l’edizione cilena del libro *Lettere ai miei amici* . Ringrazio Luis Felipe Garcia per quanto ha detto in rappresentanza della casa editrice Virtual. A Volodia Teitelboim<sup>1</sup>, che ringrazio per il suo intervento, mi riservo di rispondere in futuro e di commentare, con l’attenzione che meritano, molti dei brillanti concetti che ha espresso in questa occasione. Ringrazio infine le importanti personalità della cultura e i giornalisti qui presenti, nonché, naturalmente, i numerosi amici che oggi ci accompagnano.
 
@@ -1088,13 +1090,13 @@ Nient’altro. Molte grazie.
 
 1 Ex-Segretario Generale del Partito Comunista Cileno (N.d.T.).
 
-**Conferenze**
+## Conferenze
 
-**UMANESIMO E NUOVO MONDO**
+### UMANESIMO E NUOVO MONDO
 
-ISTITUTO NAZIONALE DI BELLE ARTI, CITTA’ DEL MESSICO, MESSICO
+##### ISTITUTO NAZIONALE DI BELLE ARTI, CITTA’ DEL MESSICO, MESSICO
 
-7 LUGLIO 1991
+##### 7 LUGLIO 1991
 
 Il tema di oggi, “Umanesimo e Nuovo Mondo”, deve essere collocato, anche se con brevi cenni, in un contesto adeguato. Quando si parla di “Umanesimo” generalmente ci si riferisce a quella corrente letteraria che ha nel Petrarca il suo iniziatore e che si sviluppa parallelamente alla grande trasformazione operata dal Rinascimento. Ma non è difficile comprovare come in altre civiltà - ed anche in quelle più vicine alla civiltà europea - una serie di temi venga affrontata a partire da un punto di vista analogo a quello degli Umanisti del Rinascimento. All’interno della cultura romana è Cicerone il rappresentante più conosciuto di questa tendenza. Dall’epoca del Rinascimento europeo, gli umanisti non solo hanno attribuito all’essere umano lo statuto di soggetto e di generatore degli eventi storici ma lo hanno collocato al centro di tutte le attività fondamentali. L’essere umano è divenuto anche il gradino più alto di un’assiologia che potremmo riassumere efficacemente con la frase: “Niente al di sopra dell’uomo e nessun uomo al di sopra di un altro”.
 
@@ -1122,11 +1124,11 @@ Oggi però nuovi pericoli minacciano l’America Latina ed in particolare questo
 
 Nient’altro, molte grazie.
 
-**LA CRISI DELLA CIVILTA’ E L’UMANESIMO**
+### LA CRISI DELLA CIVILTA’ E L’UMANESIMO
 
-Accademia delle Scienze, Mosca, russia
+##### Accademia delle Scienze, Mosca, russia
 
-18 maggio 1992
+##### 18 maggio 1992
 
 Ringrazio l’Accademia delle Scienze di Mosca, il Club “Intenzioni Umaniste” ed i rappresentanti del mondo della cultura, qui presenti; ringrazio gli editori dei miei scritti, l’équipe dei traduttori ed i numerosi amici che mi hanno invitato a parlare qui oggi; ringrazio i mezzi d’informazione per la collaborazione offerta ed infine, naturalmente, ringrazio tutti voi per la vostra presenza.
 
@@ -1178,11 +1180,11 @@ Nient’altro, molte grazie.
 
 2 Si tratta di una parafrasi degli ultimi versi dell’*Andromaca* di Euripide (N.d.T.).
 
-**VISIONE ATTUALE DELL’UMANESIMO**
+### VISIONE ATTUALE DELL’UMANESIMO
 
-Università’ Autonoma di Madrid, Madrid, SPAGNA
+##### Università’ Autonoma di Madrid, Madrid, SPAGNA
 
-16 APRILE 1993
+##### 16 APRILE 1993
 
 Ringrazio l’Università Autonoma di Madrid per l’opportunità offertami di presentare il mio punto di vista, ed il Forum Umanista dell’Università per avermi invitato a parlare oggi in questa sede. Ringrazio per la loro presenza i docenti, gli studenti, gli esponenti della stampa e gli amici, e infine ringrazio tutti voi che siete qui.
 
@@ -1266,11 +1268,11 @@ Nient’altro. Molte grazie.
 
 1 In francese nel testo (N.d.T.).
 
-**Le condizioni del dialogo**
+### Le condizioni del dialogo
 
-Accademia delle Scienze, Mosca, russia
+##### Accademia delle Scienze, Mosca, russia
 
-6 ottobre 1993
+##### 6 ottobre 1993
 
 Signor Vicepresidente dell’Accademia delle Scienze di Russia, Vladimir Kudriatsev, illustri professori ed amici.
 
@@ -1302,11 +1304,11 @@ Quando mi è giunto il riconoscimento dell’Accademia, ho intuito che in alcune
 
 Il mio ringraziamento va a questa prestigiosa istituzione ed a voi tutti, insieme al mio più vivo desiderio che un dialogo fruttifero si approfondisca e si estenda al di là delle aule accademiche.
 
-**FORUM UMANISTA**
+### FORUM UMANISTA
 
-MOSCA, RUSSIA
+##### MOSCA, RUSSIA
 
-7 OTTOBRE 1993
+##### 7 OTTOBRE 1993
 
 Cari amici:
 
@@ -1330,13 +1332,13 @@ Vorrei anche richiamare l’attenzione di chi parteciperà al lavoro delle commi
 
 Saluto fraternamente i membri di questo Forum e porgo a tutti i migliori auguri per la realizzazione dei lavori che oggi hanno inizio.
 
-**CHE COSA INTENDIAMO OGGI PER UMANESIMO UNIVERSALISTA**
+### CHE COSA INTENDIAMO OGGI PER UMANESIMO UNIVERSALISTA
 
-COMUNITA’ EMANU-EL, SEDE DELL’EBRAISMO LIBERALE IN ARGENTINA
+##### COMUNITA’ EMANU-EL, SEDE DELL’EBRAISMO LIBERALE IN ARGENTINA
 
-BUENOS AIRES, ARGENTINA
+##### BUENOS AIRES, ARGENTINA
 
-24 NOVEMBRE 1994
+##### 24 NOVEMBRE 1994
 
 Ringrazio la comunità Emanu-El ed il rabbino Sergio Bergman per l’opportunità che oggi mi offrono di parlare qui. Ringrazio per la loro presenza i membri della comunità, i correlatori e, in generale, gli amici dell’umanesimo.
 
@@ -1440,7 +1442,7 @@ Se, invece, nel cuore delle religioni Dio è morto, allora possiamo essere sicur
 
 Nient’altro. Molte grazie.
 
-**INDICE**
+## INDICE
 
 AL LETTORE
 
