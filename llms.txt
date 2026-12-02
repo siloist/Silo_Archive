@@ -1,0 +1,74 @@
+# Silo's Archive
+
+> Markdown versions of the works of Silo in Spanish, Italian, English and French. One file per text; the same work in different languages shares its `work` key (see catalog.yaml).
+
+Each link is the raw Markdown file. The front matter of every file gives its title, work, type, year, language and original language.
+
+## Books
+
+- [Apuntes de psicología](https://raw.githubusercontent.com/siloist/Silo_Archive/main/es/books/apuntes-de-psicologia.md): es, work apuntes-de-psicologia
+- [Appunti di Psicologia](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/books/appunti-di-psicologia.md): it, work apuntes-de-psicologia
+- [Cartas a mis amigos](https://raw.githubusercontent.com/siloist/Silo_Archive/main/es/books/cartas-a-mis-amigos.md): es, work cartas-a-mis-amigos
+- [Comentarios a El Mensaje de Silo](https://raw.githubusercontent.com/siloist/Silo_Archive/main/es/books/comentarios-a-el-mensaje-de-silo.md): es, work comentarios-a-el-mensaje-de-silo
+- [Commenti a Il Messaggio di Silo](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/books/commenti-a-il-messaggio-di-silo.md): it, work comentarios-a-el-mensaje-de-silo
+- [Commentaries on Silo's Message](https://raw.githubusercontent.com/siloist/Silo_Archive/main/en/books/commentaries-on-silo-message.md): en, work comentarios-a-el-mensaje-de-silo
+- [Commentaires au Message de Silo](https://raw.githubusercontent.com/siloist/Silo_Archive/main/fr/books/commentaires-au-message-de-silo.md): fr, work comentarios-a-el-mensaje-de-silo
+- [Contribuciones al pensamiento](https://raw.githubusercontent.com/siloist/Silo_Archive/main/es/books/contribuciones-al-pensamiento.md): es, work contribuciones-al-pensamiento
+- [Contributi al Pensiero](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/books/contributi-al-pensiero.md): it, work contribuciones-al-pensamiento
+- [Diccionario del Nuevo Humanismo](https://raw.githubusercontent.com/siloist/Silo_Archive/main/es/books/diccionario-del-nuevo-humanismo.md): es, work diccionario-del-nuevo-humanismo
+- [Dizionario del Nuovo Umanesimo](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/books/dizionario-del-nuovo-umanesimo.md): it, work diccionario-del-nuevo-humanismo
+- [El día del león alado](https://raw.githubusercontent.com/siloist/Silo_Archive/main/es/books/el-dia-del-leon-alado.md): es, work el-dia-del-leon-alado
+- [Il Giorno del Leone Alato](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/books/il-giorno-del-leone-alato.md): it, work el-dia-del-leon-alado
+- [El Mensaje de Silo](https://raw.githubusercontent.com/siloist/Silo_Archive/main/es/books/el-mensaje-de-silo.md): es, work el-mensaje-de-silo
+- [Il Messaggio di Silo](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/books/il-messaggio-di-silo.md): it, work el-mensaje-de-silo
+- [Silo's Message](https://raw.githubusercontent.com/siloist/Silo_Archive/main/en/books/silo-message.md): en, work el-mensaje-de-silo
+- [Le Message de Silo](https://raw.githubusercontent.com/siloist/Silo_Archive/main/fr/books/le-message-de-silo.md): fr, work el-mensaje-de-silo
+- [Experiencias guiadas](https://raw.githubusercontent.com/siloist/Silo_Archive/main/es/books/experiencias-guiadas.md): es, 1980, work experiencias-guiadas
+- [Esperienze guidate](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/books/esperienze-guidate.md): it, 1980, work experiencias-guiadas
+- [Guided Experiences](https://raw.githubusercontent.com/siloist/Silo_Archive/main/en/books/guided-experiences.md): en, 1980, work experiencias-guiadas
+- [Habla Silo](https://raw.githubusercontent.com/siloist/Silo_Archive/main/es/books/habla-silo.md): es, work habla-silo
+- [Parla Silo](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/books/parla-silo.md): it, work habla-silo
+- [Silo Speaks](https://raw.githubusercontent.com/siloist/Silo_Archive/main/en/books/silo-speaks.md): en, work habla-silo
+- [Humanizar la Tierra](https://raw.githubusercontent.com/siloist/Silo_Archive/main/es/books/humanizar-la-tierra.md): es, work humanizar-la-tierra
+- [Umanizzare la terra](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/books/umanizzare-la-terra.md): it, work humanizar-la-tierra
+- [Humanize the Earth](https://raw.githubusercontent.com/siloist/Silo_Archive/main/en/books/humanize-the-earth.md): en, work humanizar-la-tierra
+- [Mitos raíces universales](https://raw.githubusercontent.com/siloist/Silo_Archive/main/es/books/mitos-raices-universales.md): es, work mitos-raices-universales
+- [Miti-radice universali](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/books/miti-radice-universali.md): it, work mitos-raices-universales
+- [Notas](https://raw.githubusercontent.com/siloist/Silo_Archive/main/es/books/notas.md): es, work notas
+
+## Letters
+
+- [Lettere ai miei amici - 1](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/letters/1991-lettere-ai-miei-amici-1.md): it, 1991, work cartas-a-mis-amigos-1
+- [Lettere ai miei amici - 2](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/letters/1991-lettere-ai-miei-amici-2.md): it, 1991, work cartas-a-mis-amigos-2
+- [Lettere ai miei amici - 3](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/letters/1991-lettere-ai-miei-amici-3.md): it, 1991, work cartas-a-mis-amigos-3
+- [Lettere ai miei amici - 4](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/letters/1991-lettere-ai-miei-amici-4.md): it, 1991, work cartas-a-mis-amigos-4
+- [Lettere ai miei amici](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/letters/1991-lettere-ai-miei-amici.md): it, 1991, work cartas-a-mis-amigos-indice
+- [Lettere ai miei amici - 5](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/letters/1992-lettere-ai-miei-amici-5.md): it, 1992, work cartas-a-mis-amigos-5
+- [Lettere ai miei amici - 10](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/letters/1993-lettere-ai-miei-amici-10.md): it, 1993, work cartas-a-mis-amigos-10
+- [Lettere ai miei amici - 6](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/letters/1993-lettere-ai-miei-amici-6.md): it, 1993, work cartas-a-mis-amigos-6
+- [Lettere ai miei amici - 7](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/letters/1993-lettere-ai-miei-amici-7.md): it, 1993, work cartas-a-mis-amigos-7
+- [Lettere ai miei amici - 8](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/letters/1993-lettere-ai-miei-amici-8.md): it, 1993, work cartas-a-mis-amigos-8
+- [Lettere ai miei amici - 9](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/letters/1993-lettere-ai-miei-amici-9.md): it, 1993, work cartas-a-mis-amigos-9
+
+## Speeches
+
+- [La Guarigione della Sofferenza](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/speeches/1969-la-guarigione-della-sofferenza.md): it, 1969, work la-curacion-del-sufrimiento
+- [The Healing of Suffering](https://raw.githubusercontent.com/siloist/Silo_Archive/main/en/speeches/1969-the-healing-of-suffering.md): en, 1969, work la-curacion-del-sufrimiento
+- [Trentesimo anniversario del Movimento Umanista](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/speeches/1999-trentesimo-anniversario.md): it, 1999, work acto-recordatorio-trigesimo-aniversario
+- [Silo’s Speech at the Commemoration of the 30th Anniversary of the Humanist Movement](https://raw.githubusercontent.com/siloist/Silo_Archive/main/en/speeches/1999-commemoration-30th-anniversary-humanist-movement.md): en, 1999, work acto-recordatorio-trigesimo-aniversario
+- [Parole pronunciate da Silo in occasione della prima celebrazione annuale del Messaggio di Silo](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/speeches/2004-prima-celebrazione-messaggio-di-silo.md): it, 2004, work primera-celebracion-anual-del-mensaje-de-silo
+- [Silo’s words at the First Annual Celebration of Silo’s Message](https://raw.githubusercontent.com/siloist/Silo_Archive/main/en/speeches/2004-first-annual-celebration-of-silo-message.md): en, 2004, work primera-celebracion-anual-del-mensaje-de-silo
+- [Inaugurazione della Sala Sudamericana](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/speeches/2005-inaugurazione-sala-sudamericana.md): it, 2005, work inauguracion-sala-sudamerica
+- [Inauguration of the South American Hall](https://raw.githubusercontent.com/siloist/Silo_Archive/main/en/speeches/2005-inauguration-of-the-south-american-hall.md): en, 2005, work inauguracion-sala-sudamerica
+- [Parole di Silo all'Inaugurazione Parco Los Manantiales](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/speeches/2006-inaugurazione-parco-los-manantiales.md): it, 2006, work inauguracion-parque-los-manantiales
+- [Giornate di Esperienze](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/speeches/2007-giornate-di-esperienze.md): it, 2007, work jornadas-de-experiencias
+- [Days of Experience](https://raw.githubusercontent.com/siloist/Silo_Archive/main/en/speeches/2007-days-of-experience.md): en, 2007, work jornadas-de-experiencias
+
+## Lectures
+
+- [Visión actual del Humanismo](https://raw.githubusercontent.com/siloist/Silo_Archive/main/es/lectures/1993-vision-actual-del-humanismo.md): es, 1993, work vision-actual-del-humanismo
+- [Visione attuale dell’Umanesimo](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/lectures/1993-visione-attuale-umanesimo.md): it, 1993, work vision-actual-del-humanismo
+
+## Notes
+
+- [Insogno ed azione - Vanità - Percezione - Esperienza trascendentale e momento storico](https://raw.githubusercontent.com/siloist/Silo_Archive/main/it/notes/2000-insogno-e-azione.md): it, 2000, work insogno-e-azione
