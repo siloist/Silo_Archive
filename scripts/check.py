@@ -3,7 +3,7 @@
 
     python3 scripts/check.py
 
-Needs markdown-it-py (pinned in scripts/requirements.txt). Exit 1 on any error.
+Needs markdown-it-py and mdit-py-plugins (pinned in scripts/requirements.txt). Exit 1 on any error.
 """
 
 from __future__ import annotations
@@ -15,6 +15,7 @@ import sys
 from pathlib import Path
 
 from markdown_it import MarkdownIt
+from mdit_py_plugins.footnote import footnote_plugin
 
 ROOT = Path(__file__).resolve().parent.parent
 LANGS = ["es", "it", "en", "fr"]
@@ -114,7 +115,7 @@ def check_text(path: Path, md: MarkdownIt, seen: dict[str, Path], bodies: dict[s
 
 
 def main() -> int:
-    md = MarkdownIt("commonmark", {"html": True}).enable("table")
+    md = MarkdownIt("commonmark", {"html": True}).enable("table").use(footnote_plugin)
     seen: dict[str, Path] = {}
     bodies: dict[str, Path] = {}
     files = [p for lang in LANGS for p in sorted((ROOT / lang).rglob("*"))]
