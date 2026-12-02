@@ -42,7 +42,7 @@ http://www.multimage.org
 
 info@multimage.org
 
-**Introduzione**
+## Introduzione
 
 Questi A*ppunti di Psicologia* del pensatore latinoamericano Mario Rodrìguez Cobos, Silo, sono la raccolta delle conferenze tenute nel 1975 nell’isola greca di Corfù, nel 1976 e 1978 a Las Palmas de Gran Canaria in Spagna e nel 2006 nel Parco de La Reja in Argentina.
 
@@ -62,13 +62,13 @@ E non ci sarebbe nulla di strano se alcuni psicologi sviluppassero in pratica un
 
 I curatori
 
-**PSICOLOGIA 1**
+## PSICOLOGIA 1
 
 *Stesura a cura dei partecipanti alle conferenze tenute dall’autore a Corfù, Grecia, nel Novembre del 1975. La “Appendice - Basi fisiologiche dello psichismo” è stata aggiunta in seguito, alla fine dello stesso anno*.
 
-**Lo psichismo**
+### Lo psichismo
 
-**Come funzione della vita**.
+#### Come funzione della vita.
 
 Fin dall’inizio la vita si è manifestata in numerose forme. Molte specie, non essendosi adattate ad ambiente e circostanze nuove, sono scomparse. Gli esseri viventi hanno bisogni che trovano soddisfazione nel loro ambiente, il che, nell’ambiente naturale, si traduce in movimento e cambiamento continui. La relazione è instabile e squilibrata, provocando nell’organismo risposte che tendono a compensare tale squilibrio e poter così mantenere la struttura che, altrimenti, scomparirebbe bruscamente. Vediamo dunque la natura vivente dispiegarsi con un’ampia varietà di forme in un ambiente dalle caratteristiche numerose, diverse e mutevoli, con alla base semplici meccanismi di compensazione rispetto ad uno squilibrio che mette in pericolo la permanenza della struttura.
 
@@ -86,7 +86,7 @@ Sarebbe sbagliato pensare che le strutture viventi cambino e trasformino solo l�
 
 La funzione dello psichismo consiste nel coordinare tutte le operazioni di compensazione dell’instabilità dell’essere vivente rispetto al suo ambiente. Senza coordinazione gli organismi risponderebbero parzialmente, senza completare le diverse componenti, senza mantenere le relazioni necessarie e, in definitiva, senza conservare la struttura nel processo dinamico di adattamento.
 
-**In relazione con l’ambiente**.
+#### In relazione con l’ambiente.
 
 Questo psichismo, che coordina le funzioni vitali, si avvale dei sensi e della memoria per percepire le variazioni dell’ambiente. Questi sensi, inizialmente molto semplici e diventati, col passare del tempo, sempre più complessi (come ogni parte degli organismi), forniscono continuamente informazioni sull’ambiente, strutturate in orientamento adattativo. L’ambiente da parte sua è estremamente vario e, per lo sviluppo dell’organismo, sono necessarie determinate condizioni ambientali minime. Laddove tali condizioni fisiche sono presenti sorge la vita; una volta nati i primi organismi, le condizioni si trasformano in modo sempre più favorevole alla vita stessa. All’inizio, però, gli organismi hanno bisogno per svilupparsi di condizioni ambientali ottimali. Le variazioni nella troposfera si comunicano a tutti gli organismi. Sullo sviluppo della vita influiscono condizioni quali il ciclo quotidiano e quello stagionale, così come la temperatura generale, le radiazioni e la luce solare. Altrettanto influente è la composizione della Terra che, nella sua ricchezza, offre materia prima che sarà poi fonte d’energia e lavoro per gli esseri viventi. Anche gli incidenti che possono prodursi in tutto il pianeta costituiscono circostanze decisive allo sviluppo organico. Glaciazioni, inabissamenti, fenomeni sismici ed eruzioni vulcaniche fino all’erosione di vento e acqua, sono tutti fattori determinanti. La vita sarà diversa nei deserti o sulle vette più alte, ai poli o in riva al mare. Da quando la vita ha fatto la sua comparsa sulla superficie terrestre, proveniente dai mari, un gran numero di organismi e specie diverse ha continuato ad apparire e scomparire. Molti individui incontrano difficoltà insuperabili, e perciò periscono; la stessa cosa succede ad intere specie, che non sono state in grado di auto-trasformarsi né di trasformare le nuove situazioni che sorgevano via via nel processo evolutivo. Eppure la vita, comprendendo al suo interno grandi numeri, grande diversità e infinite possibilità, si fa continuamente strada.
 
@@ -96,7 +96,7 @@ Si tratta di organismi in cui le funzioni si regolano in base a uno psichismo ch
 
 In natura, dopo molti tentativi, iniziarono a svilupparsi i mammiferi, in forme differenti e innumerevoli; tali mammiferi si diversificarono in vario modo, fino ad arrivare, in epoca recente, agli ominidi, con i quali iniziò lo sviluppo specifico dello psichismo.
 
-**Nell’essere umano**.
+#### Nell’essere umano.
 
 Un salto notevole si produsse quando tra gli ominidi iniziò la codificazione dei segni (suoni e gesti); i segni codificati si sono poi fissati con maggior permanenza (segni e simboli impressi in memoria). Tali segni migliorano la comunicazione che mette in relazione sia gli individui tra loro sia questioni d’importanza vitale per gli individui stessi, riferite all’ambiente in cui vivono. La memoria si amplia; non è solo trasmissione genetica e memoria individuale, perché grazie alla codificazione di segnali i dati possono essere immagazzinati e trasmettersi segnicamente, crescendo così l’informazione e l’esperienza sociale.
 
@@ -120,11 +120,11 @@ D’altra parte ancora, il processo biologico che una persona attraversa, dalla 
 
 Per poter addivenire a una visione integrata dell’attività dello psichismo umano ne presenteremo le diverse funzioni, che potremmo arrivare a localizzare fisiologicamente. Prenderemo anche in considerazione il sistema di impulsi capace di generare, trasferire e trasformare l’informazione da un apparato all’altro.
 
-**Apparati dello psichismo**
+### Apparati dello psichismo
 
 Con apparato intendiamo le specializzazioni sensoriali e di memoria che operano in modo integrato nella coscienza per mezzo di impulsi. Questi, a loro volta, subiscono numerose trasformazioni secondo l’ambito psichico in cui agiscono.
 
-**Sensi**.
+#### Sensi.
 
 I sensi hanno la funzione di ricevere e somministrare dati alla coscienza e alla memoria, essendo organizzati in maniera differente secondo le necessità e le tendenze dello psichismo.
 
@@ -143,7 +143,7 @@ Caratteristiche comuni dei sensi
 9. Tutti i sensi presentano registri propri, dati dalla variazione del tono nel momento in cui compare lo stimolo e dal fatto stesso di percepire.
 10. Nella percezione, tutti i sensi possono commettere errori. Tali errori possono dipendere dal blocco del senso (per irritazione sensoriale, ad esempio) o per disfunzione o deficienza del senso (miopia, sordità, ecc.), nonché per mancato intervento di uno o più tra gli altri sensi che contribuiscono a stabilire i parametri della percezione (per esempio ci sembra che qualcosa o qualcuno sia lontano e invece, quando lo si vede, è vicino). Ci sono poi errori di creazione artificiale, dati da condizioni meccaniche: come quando, esercitando pressione sui globi oculari, ci sembra di “vedere luci”, o quando, con una temperatura esterna similare a quella della pelle, abbiamo la sensazione che il corpo si espanda. In genere a questi errori dei sensi si dà il nome di “illusioni”.
 
-**Memoria**.
+#### Memoria.
 
 La memoria ha la funzione di imprimere e ritenere dati provenienti dai sensi e/o dalla coscienza; inoltre, quando è necessario, somministra dati al coordinatore (è l’atto del ricordare). A maggior quantità di dati di memoria corrisponde un maggior numero di opzioni nelle risposte. Nelle risposte basate su precedenti si risparmia energia, che resta dunque più ampiamente disponibile. Il lavoro della memoria dà alla coscienza riferimenti utili al suo dislocarsi e permanere nel tempo. I rudimenti della memoria compaiono nell’inerzia propria dell’attività di ogni senso, estendendosi come memoria generale a tutto lo psichismo. L’atomo minimo teorico di memoria è la reminiscenza, ma la cosa che si può registrare è che nella memoria si ricevono, elaborano ed ordinano dati provenienti dai sensi e dal coordinatore, sotto forma di memorizzazioni strutturate. L’ordinamento avviene per fasce o zone tematiche, e secondo una cronologia propria. Da ciò si deduce che l’atomo reale sarebbe: dato + attività dell’apparato.
 
@@ -175,13 +175,13 @@ Errori di memoria
 
 Il più frequente è il falso riconoscimento, che nasce quando un nuovo dato non viene messo correttamente in relazione con un dato precedente. Una variante (o ricordo equivoco) consiste nel sostituire un dato non presente nella memoria con un altro. Le amnesie consistono nell’impossibilità totale di evocare dati o sequenze complete di dati, al contrario dell’ipermnesia, ovvero della sovrabbondanza di ricordi. Va detto che ogni memorizzazione è comunque associata ad altre contigue, vale a dire che non esiste alcun ricordo isolato, ma il coordinatore seleziona tra i ricordi quelli che gli sono necessari; ecco qui un altro errore, che si dà quando ricordi contigui assumono una posizione centrale. Sulla condotta possono influire direttamente dati di memoria che non passano attraverso il coordinatore e che danno origine a comportamenti inadeguati alla situazione, indipendentemente dal fatto che si possa avere registro di tali condotte inadeguate. Un altro caso di errore è il “*déja vu*”, ovvero la sensazione di aver già vissuto una situazione in realtà completamente nuova.
 
-**Coscienza**
+### Coscienza
 
 La coscienza può essere definita come il sistema di coordinazione e registro messo in atto dallo psichismo umano. Di conseguenza non si considera cosciente alcun fenomeno che non sia registrato, né tanto meno alcuna operazione dello psichismo in cui non rientrino compiti di coordinazione. Ciò è possibile perché le possibilità di registro e coordinazione hanno uno spettro molto ampio e la maggiore difficoltà è quella di individuare le soglie, i limiti di registro e coordinazione. Questo ci porta a una considerazione immediata: in genere si vincola la “coscienza” all’”attività di veglia”, escludendo dalla coscienza tutto il resto, il che ha fatto sorgere concezioni prive di fondamento, come quella dell’”incoscio”. Ciò è accaduto sia perché non sono stati studiati a sufficienza i differenti livelli di lavoro della coscienza sia perché non è stata analizzata la struttura di presenza e compresenza, con cui il meccanismo dell’attenzione lavora. Esistono poi altre concezioni in cui la coscienza è vista come passiva; eppure essa lavora attivamente, strutturando e coordinando necessità e tendenze dello psichismo con apporti sensoriali e di memoria, il tutto mentre orienta le variazioni costanti della relazione tra corpo e psichismo, vale a dire tra struttura psicofisica e mondo.
 
 Riteniamo meccanismi fondamentali quelli preposti alla reversibilità, che permettono alla coscienza di orientarsi, per mezzo dell’attenzione, verso la fonte d’informazione sensoriale (appercezione) e mnemica (evocazione). Quando l’attenzione è diretta all’evocazione può, inoltre, scoprire o far emergere fenomeni che, nel momento in cui furono registrati, non vennero avvertiti: tale riconoscimento è considerato come appercezione nell’evocazione. La messa in atto di meccanismi di reversibilità è direttamente in rapporto con il livello di lavoro della coscienza; a misura in cui si scende di livello nella coscienza il lavoro di tali meccanismi diminuisce, e viceversa.
 
-**Struttura della coscienza**.
+#### Struttura della coscienza.
 
 La sua struttura minima è la relazione atto-oggetto, legata da meccanismi d’intenzionalità della coscienza. Questa connessione tra atti e oggetti è permanente, anche in presenza di atti finalizzati alla ricerca di oggetti che, in quel momento, non si sanno definire: è questa situazione a dare dinamica alla coscienza. Gli oggetti della coscienza (percezioni, ricordi, rappresentazioni, astrazioni, ecc.) appaiono come correlati intenzionali degli atti della coscienza; l’intenzionalità è sempre lanciata verso il futuro, il che si registra come tensione di ricerca, ma anche nel passato, cioè nell’evocazione. Perciò i tempi della coscienza si incrociano nel momento presente. La coscienza prefigura e ricorda, ma nel momento della *implesion* lavora al presente. Quando si è alla ricerca di un ricordo, l’oggetto evocato, quando appare, “si rende presente”; finché ciò non accade, la coscienza non ha completato il suo atto. L’azione di completamento è registrata come distensione; quando gli atti incontrano il loro oggetto, rimane energia libera che viene utilizzata dalla coscienza per nuovi compiti. Le operazioni qui descritte sono caratteristiche del livello di veglia, giacché in altri livelli (come, per esempio, nel sonno) la struttura del tempo è differente. Il tempo psicologico dipende perciò dal livello di lavoro dello psichismo; il tempo di lavoro del coordinatore in stato di veglia è il presente, dal quale si possono effettuare numerosi giochi temporali di protensioni e ritenzioni che però continueranno a incontrarsi, sempre, nel momento presente. L’efficacia dei meccanismi di reversibilità e il tempo presente sono caratteristiche della veglia.
 
@@ -195,7 +195,7 @@ La capacità di astrazione della coscienza aumenta a livello di veglia e diminui
 
 L’immaginazione nasce con il lavoro dei meccanismi di associazione: per contrasto (bianco-nero), per contiguità (ponte-fiume) e per similitudine (rosso-sangue). Possiamo distinguere due tipi d’immaginazione, una divagatoria e un’altra plastica o diretta. La prima si caratterizza per la libera associazione, senza guida, in cui le immagini si liberano e s’impongono alla coscienza (come sogni e divagazioni, per esempio). In quella plastica o diretta c’è invece una certa libertà operativa, fermo restando un orientamento rispetto a un piano d’inventiva in cui si vuole dare forma a qualcosa che ancora non esiste. A seconda che gli impulsi che arrivano alla coscienza siano elaborati dall’uno o l’altro dei meccanismi segnalati (astrazione, classificazione, divagazione o immaginazione diretta) si otterranno traduzioni diverse, dando forma a molteplici rappresentazioni.
 
-**Livelli di coscienza**.
+#### Livelli di coscienza.
 
 La coscienza può essere completamente immersa nel sonno, in dormiveglia o sveglia, ma anche in fasi intermedie o di transizione. Esistono gradazioni tra livelli di coscienza, non ci sono tagli netti tra l’uno e l’altro. Parlare di livelli significa parlare di operazioni differenti e del registro di tali operazioni. È grazie a tale registro che possiamo distinguere tra diversi livelli di coscienza, e non si può conservare il registro dei livelli come se questi fossero ambiti vuoti.
 
@@ -255,7 +255,7 @@ Circuito integrato tra sensi, memoria e coordinatore
 
 Le connessioni tra sensi, memoria e coscienza rivelano aspetti di grande importanza nel funzionamento dello psichismo. Tali circuiti di connessione lavorano autoregolandosi perfettamente. Così nel momento in cui il coordinatore opera un’appercezione della percezione, l’evocazione ne è inibita e, inversamente, l’appercezione della memoria inibisce la percezione; similmente l’ingresso di stimoli interni è frenato nel momento in cui intervengono quelli esterni, e viceversa. L’autoregolazione maggiore è evidente nei cambi del livello di lavoro, in cui all’aumentare del sonno (vale a dire al diminuire della veglia) i meccanismi di reversibilità si bloccano, mentre si liberano completamente i meccanismi associativi; da parte loro, nel momento stesso in cui iniziano il proprio lavoro, i meccanismi critici inibiscono quelli associativi e lo stato di veglia aumenta. Anche tra i sensi esiste un’interregolazione automatica: quando la vista si acutizza diminuiscono tatto, olfatto e udito e la stessa cosa vale per tutti i sensi (ad esempio si usa chiudere gli occhi per udire meglio).
 
-**Impulsi**
+### Impulsi
 
 Gli impulsi che arrivano al coordinatore, provenienti dai sensi e dalla memoria, sono trasformati in rappresentazioni, strutture di percezione ed evocazione che vengono elaborate al fine di trovare risposte efficaci nel lavoro di ricerca dell’equilibrio tra ambiente interno ed esterno. Così, per esempio, mentre un insogno è un’elaborazione-risposta all’ambiente interno, uno spostamento motorio è un movimento-risposta all’ambiente esterno, o nel caso delle rappresentazioni, un’ideazione portata a livelli segnici è un altro tipo di rappresentazione-risposta all’ambiente esterno. D’altro canto, qualsiasi rappresentazione si collochi nel campo di presenza del coordinatore suscita catene associative tra l’oggetto e la sua compresenza. Così, mentre l’oggetto è colto con grande precisione nel campo della presenza, in quello della compresenza compaiono relazioni tra altri oggetti, non presenti ma ad esso vincolati. Si avverte qui l’importanza dei campi di presenza e compresenza nella traduzione di impulsi, come nel caso della traduzione allegorica in cui molta materia prima proviene da dati arrivati alla compresenza dello stato di veglia.
 
@@ -263,7 +263,7 @@ Uno studio degli impulsi è molto importante, visto il lavoro particolare che il
 
 Sulla base di queste vie di astrazione e di associazione si strutturano forme, ovvero nessi tra la coscienza che le costituisce e i fenomeni del mondo oggettuale cui sono riferite.
 
-**Morfologia degli impulsi**.
+#### Morfologia degli impulsi.
 
 A questo livello di esposizione intenderemo le “forme” come fenomeni di percezione o rappresentazione. La morfologia degli impulsi studia le forme come strutture tradotte e trasformate dall’apparato psicofisico nel loro lavoro di risposta agli stimoli.
 
@@ -289,7 +289,7 @@ Caratteristiche di segno, allegoria e simbolo
 
 Il segno è convenzionale, operativo, associativo, a volte figurativo a volte no. L’allegoria è centrifuga, moltiplicatrice, associativa, epocale e figurativa. Il simbolo è centripeto, sintetico, non associativo, non epocale e non figurativo.
 
-**Simbolica**.
+#### Simbolica.
 
 Il simbolo come atto visuale
 
@@ -305,7 +305,7 @@ Il simbolo come traduzione degli impulsi interni
 
 Nel sogno e nella produzione artistica il simbolismo generalmente risponde a impulsi cenestesici tradotti a livello di rappresentazione visuale. Un altro caso di manifestazione simbolica come traduzione degli impulsi interni è quella di alcune posture conosciute in oriente come *mudra*. Alcuni atteggiamenti corporali generali ed il loro significato sono conosciuti in tutto il mondo; è il caso del corpo eretto con le braccia aperte, che esprime simbolicamente situazioni mentali completamente opposte a quelle espresse da un corpo racchiuso in sé stesso, come nella posizione fetale.
 
-**Segnica**.
+#### Segnica.
 
 Il segno adempie la funzione di esprimere convenzionalmente astrazioni al fine di operare nel mondo, unificando in uno stesso livello di linguaggio fenomeni di natura diversa. Espressione e significato sono una struttura: quando il significato di un’espressione è sconosciuto, il segno perde valore operativo. Le espressioni equivoche o multivoche sono quelle che ammettono vari significati; la loro comprensione è ricavabile dal contesto. È il contesto che uniforma il livello di linguaggio, ma i contesti in genere si collocano al di fuori dell’ambito di un livello di linguaggio dato. Nascono così espressioni sincategorematiche od occasionali. Prendiamo il caso di qualcuno che senta bussare alla porta e che chieda “chi è?”; ebbene, diverse persone risponderanno “io”, e si capirà ogni volta di chi si tratta per la voce, l’ora, l’eventuale attesa di una visita, ecc., cioè per contesti esterni al livello di linguaggio usato, nel quale si dirà sempre e comunque: “io”. Quanto al segno in sé, esso può essere espressione d’un significato, o adempiere la funzione, se ha carattere associativo, di segnalare un’altra identità.
 
@@ -317,7 +317,7 @@ La funzione segnica di simboli ed allegorie
 
 Un simbolo si converte in segno quando gli si dà valore convenzionale e lo si considera in senso operativo. Anche le allegorie adempiono funzioni segniche.
 
-**Allegorica**.
+#### Allegorica.
 
 Le allegorie sono narrazioni plasticamente trasformate, in cui la diversità è unificata o moltiplicata per allusione, ma in cui inoltre si concretizza ciò che è astratto. Il carattere moltiplicativo dell’allegoria ha a che vedere con il processo associativo della coscienza.
 
@@ -347,7 +347,7 @@ Contenitori (custodiscono, proteggono o rinchiudono quel che c’è al loro inte
 
 Per poter interpretare appieno un sistema allegorico sarà bene seguire un piano di lavoro che inizi separando le componenti simbolica e segnica. Successivamente si dovrà cercare di comprendere la funzione assolta da ciascuno degli elementi presi in considerazione nonché l’origine della materia prima allegorica (capire cioè se si tratta di oggetti culturali, di ricordi alla rinfusa, di insogni o di immagini oniriche).
 
-**Comportamento**
+### Comportamento
 
 Abbiamo visto lo psichismo come coordinatore delle relazioni tra ambienti differenti, quello interno del corpo e quello esterno o ambientale. Da entrambi gli ambienti lo psichismo ottiene informazioni per mezzo dei sensi, immagazzinando esperienza grazie alla memoria e procede all’adeguamento grazie ai centri. Chiamiamo questo “adeguamento” tra ambienti col nome di “comportamento”, considerandolo come un caso particolare di espressione dello psichismo. I suoi meccanismi di base sono gli istinti di conservazione (individuale e della specie) e le tendenze intenzionali.
 
@@ -355,7 +355,7 @@ Il comportamento si struttura in base a qualità innate proprie della struttura 
 
 In qualsiasi processo di adattamento la struttura psicofisica si orienta in base agli indicatori di piacere e dispiacere. Il dispiacere funziona da segnale di ciò che è pericoloso per la vita, tossico, repressivo o, più in generale, pregiudizievole per la struttura psicofisica. Il piacere, mentre stimola e motiva lo psichismo, traccia le direttrici ottimali da seguire. D’altra parte il comportamento trova limiti nelle possibilità dello psichismo, in quelle del corpo ed in quelle presentate di volta in volta dalle circostanze. I limiti dello psichismo si ampliano progressivamente in base alle qualità acquisite, quelli corporei invece non possono espandersi nella stessa misura, senza contare che, con l’età, le limitazioni aumentano. Ciò non significa che il corpo non possieda tutte le facoltà per agire efficacemente nell’ambiente ma che il corpo pone limiti e condizioni che lo psichismo non può ignorare senza arrecare danno a se stesso. Nelle relazioni tra psichismo, corpo ed ambiente il corpo effettuerà le proprie operazioni oggettuali con maggiore o minor successo: nel primo caso si avrà adattamento, nel secondo disadattamento.
 
-**I centri come specializzazioni delle risposte relazionali**.
+#### I centri come specializzazioni delle risposte relazionali.
 
 Nella struttura umana il semplice meccanismo originale di stimolo-risposta appare altamente complesso, essendo caratteristica di tale struttura la “risposta differita”, che si differenzia dalla “risposta riflessa” per via dell’intervento dei circuiti di coordinazione e per la possibilità di canalizzare la risposta grazie ai diversi centri d’attività neuro-endocrina. I centri lavorano in modo strutturale tra loro e con registri propri, oltre al registro generale che il coordinatore ha grazie all’informazione che gli arriva dai sensi interni nel momento di agire nell’ambiente, nonché grazie alle connessioni tra centro e coordinatore stesso.
 
@@ -389,7 +389,7 @@ Caratterologia
 
 Le molteplici tendenze delle persone, le loro differenti conformazioni fisiche e la diversità delle azioni con le quali rispondono al mondo rendono molto difficile il compito di stabilire classificazioni di carattere in base a tratti comuni. Uno studio di questo tipo dovrebbe prendere in considerazione il fatto che la situazione degli individui nell’ambiente è dinamica e variabile, che nel corso della vita si acquisisce esperienza e che si possono verificare incidenti che producono trasformazioni profonde del comportamento. Una “caratterologia” possibile dovrebbe occuparsi della combinazione tra ciò che è innato e ciò che è acquisito. Le disposizione innate, anch’esse suscettibili di cambiamento, si riflettono in attitudini psichiche e forme corporee più o meno tipiche. D’altra parte questa tipicità è il risultato del lavoro predominante di alcuni centri rispetto ad altri, con la loro velocità di risonanza e la direzione della loro energia caratteristica, ma anche questo sarà modificabile secondo la struttura della situazione. Vale a dire che si potrebbe stabilire anche una tipologia situazionale, giacché negli stessi tipi di base scopriamo risposte differenti. Al tipo di base si aggiungono le forme culturali proprie dell’epoca, la situazione sociale, il genere di compiti quotidiani e così via; tutto ciò configura quel che chiamiamo “personalità”.
 
-**Cicli dello psichismo**.
+#### Cicli dello psichismo.
 
 Lo psichismo umano, di notevole complessità, ha tra i suoi predecessori altre forme organiche, condizionate dai macrocicli della natura come le stagioni e il passaggio dal giorno alla notte. Numerose variazioni modificano le condizioni interne ed esterne dello psichismo; abbiamo variazioni di temperatura e di luminosità, così come variazioni climatiche all’interno d’ogni stagione. Tutti gli organismi sono determinati, in maniera maggiore o minore, dai cicli naturali. L’essere umano è meno condizionato dalla ciclicità organica delle altre specie e il suo psichismo riesce a modificarsi, raggiungendo un’indipendenza sempre maggiore. Un esempio chiarissimo è l’attività sessuale che, a differenza di altre specie, è sempre più indipendente dai cicli stagionali.
 
@@ -397,7 +397,7 @@ Nei meccanismi di coscienza esistono ritmi diversi, come dimostrano le scariche 
 
 Il ciclo maggiore dell’essere umano è dato dal tempo vitale, che le diverse tappe esistenziali portano a compimento; nascita, infanzia, adolescenza, giovinezza, prima e seconda maturità, anzianità, vecchiaia e morte. In ogni tappa avvengono trasformazioni dello psichismo, secondo le necessità organiche, secondo gli interessi, le possibilità offerte dall’ambiente e così via; infine, i cicli e i ritmi psicosomatici mostrano modificazioni rilevanti secondo i cambiamenti di direzione che si producono nei momenti in cui le varie tappe vitali iniziano e finiscono.
 
-**Le risposte al mondo come compensazioni strutturatici**.
+#### Le risposte al mondo come compensazioni strutturatici.
 
 Di fronte al mondo, la coscienza tende a compensarlo in modo strutturato grazie a un complesso sistema di risposte. Alcune risposte (espresse attraverso i centri) arrivano al mondo oggettuale direttamente, ma altre restano nella coscienza ed arrivano al mondo indirettamente tramite alcune manifestazioni del comportamento. Queste compensazioni della coscienza tendono ad equilibrare l’ambiente interno rispetto all’esterno. Tale vincolo si stabilisce in base alle esigenze che nascono nell’individuo quando sente l’urgenza di rispondere ad un mondo complesso (naturale, umano, sociale, culturale, tecnico e così via). Ecco allora nascere il “nucleo dell’insogno” come risposta compensatoria più rilevante e gli “insogni secondari” come risposte particolari a tali esigenze. Gli insogni sono visualizzabili come immagini; non così il loro nucleo, percepito piuttosto come un clima allusivo che continua a conformarsi col tempo, acquisendo progressivamente il potere di direzione delle tendenze e delle aspirazioni personali. Nella fase di esaurimento dal nucleo dell’insogno, quando questo cessa di dirigere lo psichismo, si possono osservare le forme e le immagini che esso ha adottato. Perciò è più facile registrare il nucleo all’inizio o alla fine del suo processo, e non nella sua tappa intermedia, che è quella nella quale più dirige l’attività psichica. Abbiamo qui un paradosso: l’essere umano non percepisce quel che più ne determina il comportamento, perché il nucleo opera come trasfondo che risponde in modo totalizzante alle molteplici esigenze della vita quotidiana.
 
@@ -415,9 +415,9 @@ Possiamo considerare i cambiamenti di comportamento come significativi o circost
 
 Il comportamento è un indicatore dei cambiamenti che c’interessano. Molte decisioni di cambiamento, o progetti di cambiamento, rimangono chiusi nello psichismo, ed è per questo che non indicano modificazioni, mentre quando producono autentici cambiamenti del comportamento è perché s’è verificata qualche modificazione nella struttura coscienza-mondo.
 
-**APPENDICE**
+### APPENDICE
 
-**Basi fisiologiche dello psichismo**.
+#### Basi fisiologiche dello psichismo.
 
 - **Sensi**
 
@@ -694,11 +694,11 @@ Vie efferenti. Oltre alle connessioni intercorticali, le vie efferenti in genera
 
 *Sintesi*. Notiamo in questo centro una specializzazione massima nell’uomo rispetto al resto dei mammiferi e delle altre specie. La sua funzione principale d’associazione ed elaborazione, unita alla caratteristica di differire la risposta nei confronti di uno stimolo, sembrano darci un’idea generale di quest’ultimo centro.
 
-**PSICOLOGIA 2**
+## PSICOLOGIA 2
 
 *Questo è un riassunto realizzato dai partecipanti agli incontri di chiarimento tenuti da Silo a Las Palmas, Canarie, a metà agosto del 1976. Troverete qui vari passaggi che riportano lo stile colloquiale degli incontri, il che rappresenta una gran differenza rispetto a Psicologia 1. D’altra parte, in questo lavoro, si riprende la tematica di quegli appunti, rimettendoli a fuoco alla luce delle teorie degli impulsi e dello spazio di rappresentazione*.
 
-**Le tre vie dell’esperienza umana: sensazione, immagine e ricordo**.
+### Le tre vie dell’esperienza umana: sensazione, immagine e ricordo.
 
 L’esperienza personale nasce dalla sensazione, dall’immaginazione e dal ricordo. Tutti naturalmente possiamo riconoscere sensazioni illusorie, immagini illusorie e ricordi illusori. Persino l’io si articola grazie alla sensazione, all’immagine e al ricordo, e quando l’io percepisce se stesso lavora anch’esso con queste vie, siano esse vere o illusorie. Le stesse vie si riconoscono in ogni possibile operazione della mente; in queste vie chiunque ammetterà l’esistenza d’errori, l’esistenza d’illusioni, però l’illusione dell’io, per quanto essa sia provabile e dimostrabile, è più difficile da ammettere.
 
@@ -728,7 +728,7 @@ Lo studio dei centri permette di differenziare le attività portate a termine da
 
 Osserviamo dunque in questa struttura un comportamento che è la forma in cui tale struttura si esprime di fronte agli stimoli secondo il determinato livello di coscienza che stia operando.
 
-**La specializzazione delle risposte di fronte agli stimoli esterni e interni. I centri**.
+### La specializzazione delle risposte di fronte agli stimoli esterni e interni. I centri.
 
 Nell’idea di “centro” si include il lavoro di diversi punti fisici, a volte molto distanti gli uni dagli altri. Vale a dire che un centro di risposta risulta da una relazione tra diversi punti del corpo. Se parliamo del centro del movimento ci rendiamo conto che non è ubicato in un punto fisico preciso bensì corrisponde all’azione di molti punti corporei. La stessa cosa accade per operazioni più complesse delle semplici operazioni di risposta del corpo. Quando si parla delle emozioni nell’essere umano si può dare l’impressione che esista un punto dal quale si gestiscano tutte le emozioni. Ma non è così. Esistono numerosi punti che, lavorando coordinatamente, provocano la risposta che chiamiamo “emotiva”.
 
@@ -768,7 +768,7 @@ Indipendentemente dagli stimoli che arrivano dal mondo esterno i centri lavorano
 
 Dobbiamo infine aggiungere che l’attività dei centri si registra in determinati punti del corpo, anche se questi punti non sono i centri. Il registro del centro vegetativo, per esempio, è un registro corporeo interno, diffuso; quando uno sente il proprio corpo lo sperimenta in modo diffuso e non solo in una parte o zona precisa. Il registro del sesso si sperimenta nel plesso sessuale. Il registro de alcuni emozioni si verifica nel plesso cardiaco e nella zona respiratoria. Il lavoro intellettuale si sperimenta nella testa (come si dice, “si pensa con la testa”). Né si deve confondere ciò che mette in moto le attività con il registro di tale attività. Ciò che mette in moto le attività è da noi chiamato “centro” e ha una propria base neuroendocrina diffusa, mentre il registro delle attività dei centri si sperimenta in via preferenziale in alcuni punti localizzati del corpo.
 
-**Livelli di lavoro della coscienza. Insogni e nucleo d’insogno**.
+### Livelli di lavoro della coscienza. Insogni e nucleo d’insogno.
 
 Tornando allo schema proposto precedentemente si trattava solo di una struttura, di un sistema di stimoli e di un centro che dava una risposta a tali stimoli. Il centro in questione in seguito si specializzava in differenti fasce che erano fasce di attività di risposta nei confronti degli stimoli. Abbiamo perciò individuato centri differenti, ma sapendo che questi centri variavano nella risposta non solo per variazioni di stimoli ma anche per lo stato in cui essi stessi si trovavano. A tale stato in cui in un determinato momento si trovavano i centri abbiamo dato il nome di livello di lavoro. Tale livello di lavoro, pertanto, procedeva a modulare l’attività del centro per quanto attiene alle risposte; se il livello di lavoro era alto, la risposta diretta al mondo era più efficace, più evidente, se il livello di lavoro era basso, la risposta diretta al mondo non era altrettanto efficace.
 
@@ -818,7 +818,7 @@ Abbiamo parlato anche del fatto che questi insogni situazionali hanno un determi
 
 È il nucleo di insogno ad orientare le tendenze della vita umana. Gli insogni secondari forniscono risposte compensatorie a stimoli situazionali e sono invasi dal clima del nucleo di insogno. Le pressioni interne che danno luogo alla nascita nel nucleo di insogno sono legate al funzionamento dei centri istintivi, così che i nuclei in questione sono fortemente legati al centro vegetativo ed al centro sessuale. Sono questi ultimi a motivare, in realtà, l’insorgenza del nucleo di insogno.
 
-**Comportamento. Paesaggio di formazione**.
+### Comportamento. Paesaggio di formazione.
 
 Lo studio dei centri, dei livelli di coscienza e del comportamento in generale, deve permetterci di articolare una sintesi elementare del funzionamento della struttura psichica umana, deve permetterci di comprendere, sempre a livello elementare, quei meccanismi di base che guidano le attività dell’essere umano a seconda della sofferenza o del piacere, e deve permetterci di comprendere non solo la captazione reale che questa struttura umana opera nei confronti della realtà circostante bensì anche la captazione illusoria che questa struttura opera nei confronti della realtà circostante e della sua propria realtà. Questi sono i punti che ci interessano. Il nostro filo conduttore è lanciato in direzione della comprensione della sofferenza, del piacere e dei dati psicologici che potrebbero essere autentici o illusori.
 
@@ -850,7 +850,7 @@ Dobbiamo considerare lo “sguardo” proprio e quello degli altri come fattori 
 
 Numerose condotte formano parte del nostro comportamento tipico attuale. Possiamo considerare queste condotte come ”tattiche” che utilizziamo per muoverci nel mondo. Molte di queste tattiche finora sono risultate adeguate, ma ce ne sono altre che riconosciamo non più operative quando non addirittura generatrici di conflitto. Tutto ciò non è assolutamente irrilevante nel momento in cui giudichiamo la nostra vista rispetto al tema dell’adattamento crescente. A questo punto siamo in condizioni di capire le radici di numerose compulsioni associate a condotte iniziate nel paesaggio di formazione, ma la modificazione di condotte legate a valori e ad una determinata sensibilità può difficilmente realizzarsi senza toccare la struttura di relazione globale col mondo in cui si vive attualmente.
 
-**Il sistema di rilevazione, registro e operazione. Sensi, immaginazione, memoria, coscienza**.
+### Il sistema di rilevazione, registro e operazione. Sensi, immaginazione, memoria, coscienza.
 
 Le tre vie esperienziali che abbiamo menzionato all’inizio (la sensazione, l’immagine e il ricordo) dovranno essere studiate con più attenzione.
 
@@ -904,7 +904,7 @@ La struttura psichica (la coscienza) procede a coordinare i dati dei sensi e que
 
 Come abbiamo già spiegato il dato non si limita ad arrivare ad un apparato che lo percepisce e che è inattivo, al contrario: il dato arriva ad un apparato che è in movimento. Questo dato, che arriva all’apparato che è in movimento, configura la percezione, cosicché la sensazione è sì un atomo teorico, ma in realtà quel che accade è il dato che arriva ad un senso che è in movimento, configurato e strutturato. A tutto ciò attribuiamo il nome di “percezione”, ossia alla sensazione più l’attività del senso. Il registro, dunque, è una strutturazione che il senso compie con il dato, non semplicemente il dato.
 
-*Caratteristiche comuni a tutti i sensi*
+#### Caratteristiche comuni a tutti i sensi
 
 a\) Tutti compiono attività d’astrazione e strutturazione degli stimoli, ciascuno secondo le proprie attitudini. Stiamo affermando che il senso elimina molti dati che gli arrivano e ne configura altri che non gli arrivano. Prendendo in esame alcuni esempi relativi alla percezione dell’occhio della rana, ricorderete come quest’animaletto avesse la percezione di un altro essere vivente di fronte a sé unicamente quando gli appariva una determinata forma (curva e bombata) purché tale forma, inoltre, fosse in movimento: se non era quella la forma, ma era in movimento, o viceversa, nell’apparato di captazione di quell’animaletto non si produceva alcun registro. Se ricorderete questo capirete a che cosa ci si stia riferendo quando si parla dell’astrazione operata dal senso e, ancora, della strutturazione che il senso compie. È da questa strutturazione di dati diversi che nasce la percezione.
 
@@ -1064,7 +1064,7 @@ Esistono importanti distinzioni tra le operazioni astrattive e le operazioni imm
 
 A seconda che gli impulsi che arrivano alla coscienza siano elaborati da uno o l’altro dei meccanismi segnalati, vale a dire dai meccanismi di astrazione o da quelli di associazione, si otterranno distinte traduzioni che si formalizzeranno in distinte rappresentazioni. Normalmente, i lavori astratti hanno poco a che vedere con l’immagine. Invece, quando si liberano i meccanismi associativi, la base del lavoro è l’immagine. Questo tema, l’immagine, ci porta ad affrontare problemi di somma importanza.
 
-**Spazio di rappresentazione**.
+#### Spazio di rappresentazione.
 
 Alcuni psicologi hanno creduto di vedere nell’immagine una brutta “copia” della percezione e, in definitiva, un errore della coscienza. Per noi l’immagine adempie numerose funzioni. Una delle più importanti funzioni dell’immagine è portare impulsi all’apparato di risposta. Ecco perciò che, quando sorge un’immagine, tende a mettersi in moto una risposta, mentre quando sorge un’astrazione non necessariamente si mette in moto una risposta. Quel che succede con “le cose che immagino” è che porto impulsi dalla rappresentazione all’apparato di risposta. Vediamo tutto ciò ricorrendo all’esempio della “tonicità muscolare”. Se immagino un oggetto a destra del mio corpo, poco a poco il mio corpo tenderà ad orientarsi in quella direzione. Se lo immagino a sinistra succederà lo stesso, ma nell’altra direzione. È più facile che la mano si muova in direzione dell’oggetto pensato, più difficile nella direzione opposta. L’immagine sta dunque predisponendo il lavoro del centro motorio in una direzione o in un’altra.
 
@@ -1120,7 +1120,7 @@ Anche tra i sensi esiste un’interregolazione automatica. Quando la vista allar
 
 Naturalmente lo spazio di rappresentazione agisce anche in pieno stato di veglia; ma, invece di assumere volume, questo spazio si “spiana”, marcando le differenze nella rappresentazione dei fenomeni interni e dei fenomeni esterni. Ad ogni modo, però, ha anche una sua profondità. Quando, in pieno stato di veglia, mi rappresento un fenomeno che sta alle mie spalle, lo rappresento in una sorta di spazio mentale che in questo caso include la parte posteriore della mia testa, sebbene lì non ci siano occhi. Siccome gli occhi e gli altri sensi esterni sono situati sulla superficie anteriore ed esterna del corpo, quando compare un tipo di rappresentazione come quella appena citata (vedere qualcosa che mi sta alle spalle) possiedo riferimenti utili a tracciare le differenze tra fenomeni di percezione, esterni, e fenomeni di rappresentazione, interni. Ciò non accade quando si scende di livello e si osserva il fenomeno in qualsiasi direzione, perché i registri cenestesici provengono da tutte le direzioni. Perciò posso vedere me stesso, come accade nei sogni, dall’esterno, come se stessi percependo dai registri che ho in diverse parti dello spazio di rappresentazione se osservo le rappresentazioni all’interno di uno spazio differente da quello vigilico (a livello del sogno), tali contenuti sembreranno esterni a chi osserva, giacché (come punto di vista) chi osserva si trova entro i limiti dello spazio di rappresentazione e funge da “contenitore” degli oggetti rappresentati. Succede però che la persona stessa (come rappresentazione) possa stare all’interno dello spazio in questione ed essere osservata dai limiti del contenitore. Naturalmente questo “se stesso” può essere rappresentato in maniere differenti: come immagine visiva o come somma di registri non visivi. A livello vigilico si osserva il mondo esterno come non incluso nello spazio di rappresentazione; “se stesso” sarà allora identificato con il punto di vista che appare nell’altro estremo della relazione, rimanendo escluso dal mondo da cui provengono le percezioni, tranne che nei casi di allucinazione in veglia, quando lo spazio di rappresentazione si modifica e i contenuti interni sono “proiettati” verso il mondo esterno e considerati, di conseguenza, alla stregua di percezioni provenienti dai sensi esterni. A sua volta, se questo accade, è perché i meccanismi di reversibilità si sono bloccati e il livello di coscienza s’è alterato.
 
-**Impulsi: traduzione e trasformazione**.
+#### Impulsi: traduzione e trasformazione.
 
 - - **Morfologia degli impulsi: segni, simboli e allegorie**.
 
@@ -1150,7 +1150,7 @@ Nell’apprendimento c’è un problema particolare perché, a mano a mano che c
 
 Come il segno in me codificato compare nuovamente lo riconosco e, con una forma caratteristica, appare situato nel mio spazio di rappresentazione. La mia coscienza può tradurre perfettamente l’immagine proveniente da un senso in immagini provenienti da altri sensi, perché, agli effetti del riconoscimento, una sola caratteristica o fascia di percezione può essere sufficiente a strutturare l’insieme oggettuale. Può così accadere che un dato proveniente dalla vista venga tradotto internamente in un dato proveniente dall’udito. Cioè, nella coscienza potrebbe innescarsi la traduzione di un dato percettivo, come se questo dato fosse arrivato da un altro senso. Perciò, anche quando il segno in questione risveglia immagini differenti, esse corrisponderanno l’una all’altra relativamente alla loro collocazione nello spazio di rappresentazione nonché alla funzione che poi assolveranno come immagine nel momento in cui lanceranno il proprio segnale al centro corrispondente. Mettiamo il caso che io ascolti il crepitio del fuoco, molto vicino a me; che io veda il fuoco, molto vicino a me; che io senta l’odore del fuoco, molto vicino a me; in ognuno di questi casi le percezioni che mi arrivano da canali differenti si struttureranno in una rappresentazione globale caratteristica. Tali percezioni saranno tutte intercambiabili, tutte sostituibili l’una con l’altra. Sostituibili e, dunque, traducibili. Esse sono situate allo stesso livello di rappresentazione, pronte a lanciare lo stesso tipo di segnale di pericolo. Perciò che io oda, veda o senta l’odore del fuoco, comunque le percezioni iniziali possono essere tradotte. Lo spostamento dei dati percettivi esterni mette in moto il mio registro interno. Se osservo una linea nello spazio e il mio occhio segue tale linea in una determinata direzione, anche nel mio registro interno noterò questo spostamento. In questo modo ciò che accade con l’occhio accade nel mio spazio interno di rappresentazione. Perciò il tipo d’immagine che appare all’esterno non è affatto indifferente, in quanto l’immagine corrispondente seguirà determinati movimenti, collocandosi in diversi punti e a diverse profondità del mio spazio interno. Basterebbe dunque studiare ciò che fa l’occhio seguendo determinati fenomeni di percezione per comprendere quel che accade internamente nel mio sistema di registro.
 
-*Segni*
+#### Segni
 
 Esiste ciò che convenzionalmente si chiama “*simbolo*” e ciò che si chiama “*allegoria*”, per quanto né l’una né l’altra di queste rappresentazioni sia stata definita con molta precisione. Internamente *un simbolo è un’immagine che sorge dal canale astrattivo, un’allegoria è un’immagine che sorge dal canale associativo*. Entrambe presentano differenze di strutturazione e, in generale, di forma. Le immagini partite dalla via astrattiva, riduttive e prive di caratteri secondari, sintetizzano un’ampia quantità di caratteristiche o astraggono l’essenziale di tutte le caratteristiche presenti, mentre le immagini corrispondenti alla via associativa sono immagini moltiplicative.
 
@@ -1162,7 +1162,7 @@ Possiamo parlare di una *segnica* e studiarla nell’ambito della comunicazione 
 
 Il nostro interesse è rivolto ai segni interni, o meglio a quei segni che stimolano registri codificati all’interno di ciascuno. Come il gesto è lanciato verso l’esterno come segno che l’altro interpreta, così anche numerosi segni, simboli ed allegorie possono essere posti nel mondo esterno e venire interpretati da altri.
 
-*Simboli*
+#### Simboli
 
 Un *punto*, nello spazio esterno, funziona nello stesso modo del punto nello spazio interno di rappresentazione. È provato che la percezione di un punto privo di riferimenti fa muovere gli occhi in ogni direzione, perché l’occhio è alla ricerca di parametri percettivi per inquadrarlo. La stessa cosa accade con un punto di rappresentazione. Davanti ad un punto immaginato si cercheranno parametri, riferimenti, fosse pure ai margini dello spazio di rappresentazione. Il punto sale, scende, si mette di lato da una parte o dall’altra e, per quanti sforzi si facciano per tenere fermo il punto, si noterà come l’”occhio interno” cerchi di trovare riferimenti interni allo spazio mentale. Ecco dunque che un punto privo di riferimenti porta gli occhi a muoversi in ogni direzione.
 
@@ -1208,7 +1208,7 @@ I segni, le allegorie ed i simboli possono servirsi reciprocamente da inquadrame
 
 *L’azione di forma del simbolo si verifica nella misura in cui si registri tale simbolo*; vale a dire che se una persona si trova all’interno di una costruzione e non sa se essa sia cubica, sferica o piramidale, l’azione di forma non si verifica. Ma se tale persona sa, o crede di sapere (per esempio sperimentalmente, con gli occhi bendati), di trovarsi all’interno d’una costruzione piramidale, sperimenterà registri molto diversi da quelli che sperimenterebbe se credesse di trovarsi all’interno di una costruzione sferica. Il fenomeno dell’“azione della forma” non si verifica in base alla forma in sé bensì in base alla rappresentazione che a tale forma corrisponde. Questi simboli, che operano come contenitori, produrranno numerose tensioni in altri contenuti; ad alcuni daranno dinamica, altri li includeranno, altri ancora li escluderanno e così via. In definitiva si stabilirà un sistema di relazioni specifiche tra contenuti, a seconda del tipo di contenitori simbolici che si configurino.
 
-*Allegorie*
+#### Allegorie
 
 Le allegorie sono agglomerati di contenuti diversi in una sola rappresentazione. Per via delle origini di ciascun elemento si usa definire le allegorie come rappresentazioni d’esseri “immaginari” o favolosi, come per esempio una sfinge. Queste immagini, sebbene fisse in una rappresentazione, adempiono una funzione “narrativa”. Se nominiamo “la Giustizia” per qualcuno potrebbe trattarsi solo di un’espressione priva di registro, oppure potrebbe rivestire vari significati che si presenterebbero secondo catene associative, ma potrebbe anche darsi il caso che questo qualcuno si rappresenti “la Giustizia” come una scena in cui diverse persone compiono attività giudiziarie, o ancora potrebbe apparirgli l’immagine di una signora con gli occhi bendati, una spada in una mano ed una bilancia nell’altra: quest’allegoria avrebbe sintetizzato i vari aspetti, presentando una sorta di narrazione in una sola immagine.
 
@@ -1260,7 +1260,7 @@ Nel momento in cui c’interessiamo di un’allegoria, nel momento in cui cerchi
 
 11\. – Per comprendere il processo e lo svolgimento di un sistema allegorico bisogna riuscire ad avere, nel corso del tempo, varie sintesi interpretative. Ecco perciò che un’interpretazione completa in un determinato momento può non essere sufficiente se non si possono intravedere il processo o le tendenze verso le quali il sistema allegorico in esame potrebbe incamminarsi. A volte, nel corso del tempo, potrà essere necessario ricorrere a varie interpretazioni.
 
-**Operativa**.
+#### Operativa.
 
 Lo spazio mentale che corrisponde esattamente al corpo è da me registrabile come somma di sensazioni cenestesiche.
 
@@ -1382,11 +1382,11 @@ A volte invece, per un altro peculiare funzionamento dei fenomeni ai livelli di 
 
 Ecco allora che dovremo risolvere parecchi problemi nel trasferimento delle cariche, nel trasferimento di immagini, nello spostamento delle immagini e nella loro trasformazione.
 
-**PSICOLOGIA 3**
+## PSICOLOGIA 3
 
 *Il presente scritto è un riassunto, realizzato dai partecipanti, delle spiegazioni date da Silo a Las Palmas de Canarias all’inizio dell’agosto 1978*.
 
-**Catarsi, trasferenza e autotrasferenza. L’azione nel mondo come forma trasferenziale**.
+### Catarsi, trasferenza e autotrasferenza. L’azione nel mondo come forma trasferenziale.
 
 Dobbiamo prendere in considerazione due circuiti di impulsi che finiscono per dare un registro interno. Un circuito corrisponde alla percezione, alla rappresentazione, alla nuova acquisizione della rappresentazione ed alla sensazione interna, mentre un altro circuito ci mostra che di qualsiasi azione intraprendo nel mondo ho pure una sensazione interna. È questa continua retroalimentazione che ci permette di apprendere facendo. Se in me non ci fosse una presa di retroalimentazione dei movimenti che sto compiendo non li potrei mai perfezionare: imparo a scrivere alla tastiera grazie alla ripetizione, vale a dire che registro le mie azioni tra riuscita ed errore, ma posso registrare atti solo se li compio.
 
@@ -1400,7 +1400,7 @@ Sappiamo come non solo il lavoro delle immagini, di cui abbiamo appena parlato, 
 
 È chiaro che l’azione che si effettua nel mondo non è indifferente. Esistono azioni delle quali si ha un registro d’unità ed altre che danno invece un registro di disintegrazione. Se studiamo il problema dell’azione nel mondo alla luce di ciò che sappiamo sui processi catartici e trasferenziali, il tema dell’integrazione e dello sviluppo dei contenuti della coscienza diventerà molto più chiaro. Torneremo su questo argomento dopo aver gettato uno sguardo allo schema generale della nostra psicologia.
 
-**Schema del lavoro integrato dello psichismo**.
+### Schema del lavoro integrato dello psichismo.
 
 *Presentiamo lo psichismo umano come una sorta di circuito integrato d’apparati e d’impulsi* in cui alcuni apparati, chiamati “sensi esterni”, sono i recettori degli impulsi provenienti dal mondo esterno. Ci sono poi apparati che ricevono impulsi dal mondo interno, dall’intracorpo; a questi diamo il nome di “sensi interni”. Tali sensi interni, molto numerosi, sono di grande importanza per noi e dobbiamo sottolineare come la psicologia più ingenua li abbia fortemente sottovalutati. Osserviamo poi come esistano altri apparati, come quelli della memoria, che captano ogni segnale, che provenga dall’esterno o dall’interno del soggetto. Esistono anche altri apparati, vale a dire quelli che regolano i livelli di coscienza, e, infine, apparati di risposta. Tutti questi apparati, nel proprio lavoro, ricorrono alla direzione di un sistema centrale che chiamiamo “coscienza”. La coscienza mette in relazione e coordina il funzionamento dei vari apparati, ma se può farlo è grazie ad un sistema d’impulsi. Gli impulsi vanno e vengono da un apparato ad un altro: impulsi che percorrono il circuito a fortissima velocità, impulsi che traducono, si deformano e si trasformano, impulsi che, in ogni caso, danno luogo a produzioni altamente differenziate di fenomeni di coscienza.
 
@@ -1414,7 +1414,7 @@ Proseguendo nella descrizione dei grandi blocchi di apparati, osserviamo le oper
 
 *Tutti gli apparati lavorano con maggiore o minor intensità secondo il livello di coscienza*. Se il nostro soggetto è in stato vigilico, sé è sveglio, gli succederanno cose molto diverse da quelle che gli succederebbero se stesse dormendo. Chiaramente ci sono molti stati e livelli intermedi. Esiste, ad esempio, un livello intermedio di dormiveglia che deriva da una mescolanza tra la veglia ed il sonno e, anche all’interno del sonno, esistono livelli differenti. Un sonno paradossale, vale a dire un sonno con immagini, non è la stessa cosa di un sonno profondo, vegetativo. Nel sonno profondo, vegetativo, la coscienza non assume dati, per lo meno nel suo campo centrale; si tratta di un sonno simile alla morte che può durare abbastanza a lungo e se, nel risvegliarsi, non si sarà passati per il sonno paradossale si avrà la sensazione che il tempo si sia contratto. È come se il tempo non fosse passato, perché il tempo della coscienza è relativo all’esistenza dei fenomeni presenti in essa: perciò, non esistendo fenomeni, per la coscienza nemmeno il tempo esiste. In questo sonno in cui non ci sono immagini le cose vanno troppo in fretta: ma non è esattamente così, perché quando si va a dormire e si dorme alcune ore, quel che succede in realtà è che si sono alternate varie fasi dei cicli. Si è passati per il sonno paradossale, poi per il sonno profondo, poi di nuovo per quello paradossale, poi ancora per quello profondo e così via. Se svegliamo il soggetto quando è nella fase di sonno profondo privo d’immagini (come possiamo verificare dall’esterno tramite elettroencefalogramma o REM, Rapid Eye Movement, rapido movimento dei globi oculari), è probabile che non ricorderà nulla delle sequenze d’immagini apparse nella fase del sonno paradossale (durante la quale, dall’esterno, si può notare sotto le palpebre del soggetto il rapido movimento dei globi oculari), mentre se lo svegliamo nel momento in cui il suo sonno è affollato d’immagini è probabile che ricorderà ciò che ha sognato. D’altra parte a chi si risvegli sembrerà che il tempo si sia contratto, perché non ricorderà tutto ciò che è successo nei differenti cicli del sonno profondo. È nei livelli bassi della coscienza, come quelli del sonno paradossale, che gli impulsi dell’intracorpo operano con più scioltezza ed è sempre qui che anche la memoria lavora più attivamente. Quel che accade è che, quando si dorme, il circuito si ricompone: non solo approfitta del sonno per eliminare tossine ma anche per trasferire cariche, cariche di contenuti della coscienza, cariche di cose che, durante il giorno, non sono state ben assimilate. Il lavoro del sonno è intenso: il corpo è in quiete, ma la coscienza lavora intensamente. Riordina i contenuti, proiettando le sequenze “filmate” all’indietro e di nuovo in avanti, classificando ed ordinando in modo diverso i dati percettuali della giornata. Durante il giorno, infatti, s’accumula un disordine percettuale molto grande, perché gli stimoli sono vari e discordanti. Nei sogni, invece, si produce un ordine davvero straordinario e le cose vengono classificate in modo estremamente corretto. Naturalmente la nostra impressione è che sia vero esattamente il contrario, vale a dire che ciò che percepiamo durante il giorno sia molto ordinato e che nei sogni ci sia un gran disordine. In realtà le cose possono anche essere molto ordinate, ma le percezioni che abbiamo di tali cose sono in grandissima misura casuali e fortemente aleatorie, laddove i sogni, nella loro meccanica, procedono a rielaborare e ricollocare i dati nei loro “archivi”. Il sogno non solo esegue questo compito straordinario ma, inoltre, cerca di ricomporre situazioni psichiche ancora in attesa di soluzione. Il sogno cerca di lanciare cariche da una parte all’altra, cerca di produrre scariche catartiche, perché esistono ipertensioni. Nei sogni si risolvono molti problemi legati ai cariche e si producono profondi rilassamenti. Anche nei sogni, però, avvengono fenomeni trasferenziali di cariche che da determinati contenuti si disperdono ad altri e da questi ad altri ancora, in un libero processo di spostamento dell’energia. Molto spesso avrete provato, dopo un bel sogno, la sensazione che qualcosa sia “andato al posto giusto”, come se si fosse verificata una transferenza empirica, come se il sogno avesse operato un trasferimento. Ci sono però anche i sogni “pesanti”, da cui ci si risveglia con la sensazione che un determinato processo interno non sia stato ben digerito. Il sogno sta compiendo il tentativo di rielaborare i contenuti, ma non ci riesce: ecco allora che il soggetto lascia quel livello con una sensazione davvero brutta. Ciò nonostante, naturalmente, il sogno è sempre finalizzato alla ricomposizione dello psichismo.
 
-**La coscienza e l’io**.
+### La coscienza e l’io.
 
 Che cosa fa la coscienza mentre i vari apparati lavorano instancabilmente? *La coscienza ha a disposizione una sorta di “direttore” delle sue diverse funzioni ed attività, conosciuto come l’”io*”. Consideriamolo così: in qualche modo riconosco me stesso, e ciò avviene grazie alla memoria. Il mio io si basa sulla memoria e sul riconoscimento di determinati impulsi interni. Ho contezza di me stesso perché riconosco alcuni dei miei impulsi interni, che sono sempre legati ad un tono affettivo caratteristico. Non solo mi riconosco come me stesso per via della mia biografia e dei miei dati di memoria: mi riconosco anche per via del mio particolare modo di sentire, per il mio particolare modo di comprendere. E dove sarebbe l’io se eliminassimo i sensi? L’io non è un’unità indivisibile, bensì è il risultato della somma e dalla strutturazione dei dati dei sensi e di quelli della memoria.
 
@@ -1422,7 +1422,7 @@ Un pensatore, alcune centinaia di anni fa, osservò d’essere in grado di pensa
 
 Commentiamo alcuni esperimenti realizzati in camera anecoica (o camera del silenzio). Una persona vi è entrata e s’è immersa in un liquido a circa 36 gradi di temperatura (vale a dire che è entrata in una vasca la cui temperatura è pari a quella corporea). L’ambiente è climatizzato per far sì che i punti del corpo emergenti dal liquido siano umidi ed alla stessa temperatura del liquido. È poi stato escluso qualsivoglia suono ambientale, ogni indizio olfattivo, luminoso e così via. Il soggetto comincia a galleggiare nell’oscurità più completa e, ben presto, inizia a sperimentare fenomeni straordinari: una mano sembra allungarsi smisuratamente e tutto il corpo ha perso i propri limiti. Ma, se si diminuisce leggermente la temperatura ambientale, succede qualche cosa di curioso: se diminuiamo di un paio di gradi la temperatura dell’ambiente esterno rispetto a quella del liquido il soggetto sente di “uscire” dalla testa e dal petto. In determinati momenti, il soggetto inizierà a sperimentare la sensazione che il proprio io non sia più nel suo corpo ma fuori di esso. Questa straordinaria rarefazione dell’ubicazione spaziale del suo io è dovuta, esattamente, alla modificazione degli impulsi percepiti dalla pelle in alcuni punti precisi (il volto ed il petto), mentre tutti gli altri punti sono totalmente indifferenziati. Se però si tornano ad uniformare la temperatura del liquido e quella dell’ambiente iniziano a prodursi altri fenomeni. Nel momento in cui mancano dati sensoriali esterni la memoria, per compensare tale assenza, inizia a scagliare sequenze di dati, tra i quali si può iniziare a ritrovare dati di memoria molto antichi. La cosa più straordinaria è che questi dati di memoria, a volte, non si presentano come succede normalmente quando si rievocano immagini della propria vita: no, essi appaiono “fuori” della testa. È come se quei ricordi “si vedessero là, fuori da sé stessi”, come fossero allucinazioni proiettate su uno schermo esterno. È chiaro: non si ha una grande nozione di dove termina il corpo, quindi non si hanno grandi riferimenti di dove sono situate le immagini. Le funzioni dell’io si sentono fortemente alterate: ricorrendo semplicemente all’eliminazione dei dati sensoriali esterni, si produce una sorta d’alterazione delle funzioni dell’io.
 
-**Reversibilità e fenomeni alterati della coscienza**.
+### Reversibilità e fenomeni alterati della coscienza.
 
 Nello schema che stiamo descrivendo nuovamente, *l’apparato della coscienza lavora con meccanismi di reversibilità*. Vale a dire che, così come percepisco un suono, cioè meccanicamente, involontariamente, così posso anche fare attenzione alla fonte dello stimolo, nel qual caso la mia coscienza tenderà a rivolgere la propria attività verso la fonte sensoriale. Percepire non è la stessa cosa che appercepire: l’appercezione, infatti, è l’attenzione più la percezione. Né ricordare, cioè il processo in base al quale quel che adesso mi passa per la testa arriva dalla mia memoria e la coscienza riceve passivamente il dato, è la stessa cosa che rammemorare, processo in cui la mia coscienza va alla fonte della memoria, lavorando in base a singolari procedimenti di selezione e scarto. Ne consegue che la coscienza dispone di meccanismi di reversibilità, che lavorano secondo lo stato di lucidità in cui la coscienza si trova in quel momento. Sappiamo come, diminuendo il livello, sia sempre più difficile risalire volontariamente alla fonte degli stimoli. Gli impulsi s’impongono, i ricordi s’impongono e tutto ciò, con gran forza di suggestione, controlla la coscienza mentre questa, indifesa, si limita a ricevere gli impulsi. Il livello di coscienza scende, diminuisce la critica, diminuisce l’autocritica e diminuisce la reversibilità, con tutte le conseguenze del caso. Tutto ciò non si dà soltanto nelle cadute di livello della coscienza ma anche nei suoi stati alterati. Chiaramente non dobbiamo confondere i livelli con gli stati. Possiamo, per esempio, essere nel livello vigilico di coscienza, ma essere in uno stato passivo, o in uno stato d’attenzione, o in uno alterato e così via. Ciascun livello di coscienza ammette distinti stati. Nel livello del sonno paradossale sono differenti gli stati di sonno tranquillo, sonno alterato e sonno sonnambòlico. *La reversibilità può anche cadere, in qualcuno degli apparati della coscienza, per via di stati alterati e non perché si sia abbassato il livello*.
 
@@ -1450,7 +1450,7 @@ Immaginiamo che, quando il soggetto era bambino, abbia ricevuto un forte shock, 
 
 Abbiamo orientato le nostre attività in direzione del superamento della sofferenza. Abbiamo del pari affermato che l’essere umano soffre per ciò che crede gli sia successo nel corso della vita, per ciò che crede gli succeda e per ciò che crede gli succederà. Sappiamo anche come questa sofferenza che l’essere umano prova in base a ciò che crede è una sofferenza reale, anche se non sia reale ciò che crede. Lavorando su sé stessi si potrà riuscire a toccare queste convinzioni dolorose, riorientando la direzione dell’energia psichica.
 
-**Il sistema di rappresentazione negli stati alterati della coscienza**.
+### Il sistema di rappresentazione negli stati alterati della coscienza.
 
 *Spostandoci attraverso lo spazio di rappresentazione, ne raggiungiamo i limiti*. A mano a mano che le rappresentazioni vanno verso il basso lo spazio tende ad oscurarsi; viceversa, quando tali rappresentazioni procedono verso l’alto esso si rischiara progressivamente. Tali differenze di luminosità tra “profondità” ed “altezze” hanno sicuramente a che vedere con l’informazione della memoria che, fin dalla prima infanzia, associa la registrazione di luminosità agli spazi più alti. Parimenti possiamo verificare come qualsiasi immagine visiva situata al livello degli occhi possieda una luminosità maggiore, mentre la sua definizione diminuisce a mano a mano che la si sposta al di fuori di quel livello. Logicamente il campo visivo si apre con più facilità di fronte agli occhi e verso l’alto (ossia verso la sommità del capo) che non di fronte e verso il basso (in direzione del tronco, delle gambe e dei piedi). Nonostante ciò, però, alcuni pittori provenienti da zone fredde e nebbiose raffigurano, nella parte bassa delle loro tele, un’illuminazione particolare che spesso accompagna campi innevati, mentre una particolare oscurità pervade gli spazi superiori, in genere coperti di nubi.
 
@@ -1478,7 +1478,7 @@ Esistono infine i cosiddetti “*stati crepuscolari della coscienza*”, in cui 
 
 *Ma si può anche entrare in un curioso stato di coscienza alterata per via della “sospensione dell’io*”. È, questa, una situazione che sembra davvero paradossale, perché per mettere a tacere l’io è necessario vigilare sulla sua attività in modo volontario, il che richiede un’azione importante di reversibilità che rafforza, di nuovo, quel che si vuole annullare. Il fatto è che tale sospensione la si può ottenere solo in base a percorsi indiretti, spostando progressivamente l’io dalla sua collocazione centrale di oggetto di meditazione. Questo io, somma di sensazione e di memoria, comincia di colpo a tacere, a destrutturarsi. Questo è possibile perché la memoria può smettere di fornire dati e la stessa cosa possono fare i sensi (per lo meno quelli esterni). *La coscienza, allora, è in condizione di trovarsi senza la presenza dell’io, in una sorta di vuoto. In una situazione di questo genere si può sperimentare un’attività mentale molto diversa da quella abituale*. Così come la coscienza si nutre degli impulsi che le arrivano dall’intracorpo, dall’esterno del corpo e dalla memoria, altrettanto si nutre degli impulsi di risposte che dà al mondo (esterno ed interno) e che rialimentano nuovamente l’ingresso al circuito. È per questa via secondaria che individuiamo i fenomeni che si producono quando *la coscienza è in grado di internalizzarsi verso “il profondo” dello spazio di rappresentazione*. “Il profondo” (chiamato anche, da alcune correnti psicologiche contemporanee, “il sé in sé”) non è esattamente un contenuto della coscienza. La coscienza può raggiungere “il profondo” grazie ad un lavoro particolare di internalizzazione. In questa internalizzazione irrompe ciò che sempre è nascosto, coperto dal “rumore” della coscienza. È nel “profondo” che s’incontrano le esperienze degli spazi e dei tempi sacri. In altre parole, è nel “profondo” che s’incontra la radice di tutta la mistica e di ogni sentimento religioso.
 
-**PSICOLOGIA 4**
+## PSICOLOGIA 4
 
 *Conferenza tenuta da Silo nel Parco de La Reja, Buenos Aires, Maggio 2006*
 
