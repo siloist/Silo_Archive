@@ -16,7 +16,7 @@ Questi "Commenti" non toccano tutti gli argomenti de "Il Messaggio di Silo", ma 
 
 Ci avvicineremo a "Il Messaggio di Silo" rispettandone l'ordine di esposizione. Pertanto, la prima parte sarà dedicata ai capitoli ed ai paragrafi del libro "Lo Sguardo Interno"; la seconda prenderà in considerazione "L'Esperienza" e la terza "Il Cammino."
 
-**Prima parte de “Il Messaggio di Silo**"
+## Prima parte de “Il Messaggio di Silo"
 
 Nella prima parte, commenteremo il libro "Lo Sguardo Interno", considerando i suoi **primi tre capitoli** che sono introduttivi e che riguardano certe precauzioni che si dovrebbero prendere per inquadrare correttamente i temi più importanti.
 
@@ -72,7 +72,7 @@ Ritornando ora ai capitoli che riguardano la Forza.
 
 I temi della Forza, del Centro Luminoso, della Luce Interna, del Doppio e della Proiezione dell'Energia, possono essere visti in due modi diversi: Primo. Considerarli come fenomeni di esperienza personale e, pertanto, considerarli relativamente incomunicabili alle persone che non li hanno registrati, limitandosi nel migliore dei casi a descrizioni più o meno soggettive. Seconda. Considerarli all’interno di una teoria più ampia che li spieghi, senza ricorrere alla prova dell'esperienza soggettiva. Tale teoria più ampia che potremmo considerare come derivazione di una Psicologia Trascendentale, è di una complessità e profondità tali che è impossibile esporla in questi semplici “Commenti su Il Messaggio di Silo."
 
-**Seconda parte de “Il Messaggio di Silo**”
+## Seconda parte de “Il Messaggio di Silo”
 
 In questa seconda parte, chiamata "L'Esperienza", prendiamo in considerazione otto cerimonie che si presentano per differenti casi e situazioni della vita personale e sociale.
 
@@ -112,7 +112,7 @@ Alla **quarta cerimonia, chiamata di "Protezione**", partecipano Ufficiante, Aiu
 
 **L'ottava ed ultima cerimonia, chiamata di "Riconoscimento**", è condotta da un Ufficiante ed un Aiutante. Nell'ambientazione si spiega che si tratta di una cerimonia di inclusione nella Comunità… *Inclusione per esperienze comuni, per ideali, atteggiamenti e procedimenti condivisi. Si realizza su richiesta di un insieme di persone e dopo di un Uffizio. Coloro che partecipano devono contare sul testo che è stato distribuito prima*. Questa cerimonia ha la struttura di una testimonianza collettiva.
 
-**Terza parte de** "**Il Messaggio di Silo**”
+## Terza parte de "Il Messaggio di Silo”
 
 In questa terza parte si presentano 17 temi di meditazione che si riferiscono al raggiungimento della coerenza nel pensare, nel sentire e nel fare. Si chiama "Il Cammino", questo lavoro che si segue per avanzare verso la coerenza, verso l'unità della vita e per evitare la contraddizione, la disintegrazione della vita. Raggruppiamo i 17 temi in 2 blocchi:
 
