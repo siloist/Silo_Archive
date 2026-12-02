@@ -414,7 +414,7 @@ Tali filosofie, peraltro, non hanno adeguatamente spiegato come l’essere umano
 
 Oggi, avendo compreso quale sia la costituzione strutturale della vita umana ed in che modo la temporalità e la spazialità siano inerenti a tale costituzione, siamo in condizioni di sapere come agire in futuro - uscendo da un “naturale” esser-gettato-nel-mondo, da una pre-storia dell’essere naturale -, e come generare intenzionalmente una storia mondiale trasformando il mondo in pro-tesi della società umana.
 
-**Note a Discussioni storiologiche**.
+### Note a Discussioni storiologiche.
 
 1 “Questa parola - storiologia - si usa qui, penso, per la prima volta...”. E più avanti: “Nella storiografia e nella filologia attuali è inaccettabile il dislivello esistente tra la precisione con cui si raccolgono o si trattano dati, e l’imprecisione, o meglio, la miseria intellettuale nell’uso delle idee costruttive.
 
